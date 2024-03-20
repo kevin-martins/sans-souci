@@ -1,5 +1,6 @@
 import React, { useRef, useState } from "react";
 import { motion } from "framer-motion";
+import { contacts } from "../constants/contacts";
 
 const ROTATION_RANGE = 25;
 const HALF_ROTATION_RANGE = ROTATION_RANGE / 2;
@@ -35,8 +36,9 @@ const MovingCard = ({ children }) => {
   };
 
   return (
-    <motion.div
+    <motion.a
       ref={ref}
+      href={contacts.tel.to}
       onMouseMove={handleMouseMove}
       onMouseLeave={handleMouseLeave}
       style={{
@@ -46,7 +48,7 @@ const MovingCard = ({ children }) => {
         rotateX,
         rotateY,
       }}
-      className="relative h-44 lg:h-[350px] lg:w-[548px] sm:w-96 mx-auto w-80 rounded-xl bg-slate-900/70 "// lg:w-[45rem] sm:w-[30rem] xs:w-[25rem] w-72 
+      className="relative hidden lg:block h-44 lg:h-[350px] lg:w-[548px] sm:w-96 mx-auto w-80 rounded-xl bg-slate-900/70 "// lg:w-[45rem] sm:w-[30rem] xs:w-[25rem] w-72 
     >
       <div
         style={{
@@ -102,7 +104,7 @@ const MovingCard = ({ children }) => {
           DEVIS GRATUIT
         </span>
       </div>
-    </motion.div>
+    </motion.a>
   );
 };
 

@@ -6,6 +6,7 @@ import PictureGallery from '../pages/PictureGallery';
 import Error404 from '../pages/Error404';
 import { HelmetProvider } from 'react-helmet-async';
 import { motion, useScroll, useSpring } from 'framer-motion';
+import Domotics from '../pages/Domotics';
 
 export const App = () => {
   const { scrollYProgress } = useScroll()
@@ -17,7 +18,7 @@ export const App = () => {
 
   return (
     <HelmetProvider>
-      <main className='text-slate-100 bg-gradient-to-t from-slate-900 to-slate-950'>
+      <main className='text-slate-100 bg-slate-800'>
           <BrowserRouter>
             <NavBar />
             <div className='min-h-screen'>
@@ -26,6 +27,7 @@ export const App = () => {
                 <motion.div className="fixed right-0 top-px w-1 h-screen bg-slate-200 origin-top" style={{ scaleY }} />
                 <Routes>
                   <Route path="/" element={<Home />} />
+                  <Route path="/domotique" element={<Domotics />} />
                   <Route path="galerie-photo" element={<PictureGallery />} />
                   <Route path="*" element={<Error404 />} />
                 </Routes>

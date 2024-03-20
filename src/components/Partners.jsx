@@ -1,28 +1,53 @@
-import React, { useRef } from 'react'
+import React, { useRef, useState } from 'react'
 import { partners } from "../constants/partners"
 import { motion, useInView } from 'framer-motion'
+import { imagePath } from '../helpers/helpers'
+
+const imgVariants = {
+  open: {
+    transform: 'translateX()',
+    delay: '5s'
+  }
+}
+
+const PartnersList = ({ isReversed }) => {
+  const [data, setData] = useState([ ...partners ])
+
+  return (
+    <>
+      {(isReversed ? data.reverse() : data).map((partner, i) => (
+        <motion.img
+          key={i}
+          src={imagePath(partner.filename, 'logos', 'svg')}
+          alt={partner.alt}
+          width={100}
+          variants={imgVariants}
+          animate='open'
+          className='w-content m-auto'
+        />
+      ))}
+    </>
+  )
+}
 
 const Partners = () => {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: false })
 
   return (
-    <div className='grid grid-cols-3 gap-10 w-max mx-auto pt-8'>
-      {partners.map((partner, i) => (
-        <motion.img
-          key={i}
-          src={'/logos/' + partner.url + '.svg'}
-          alt={partner.alt}
-          width={200}
-          ref={ref}
-          style={{
-            transform: isInView ? "scale(1, 1)" : "scale(0, 0)",
-            transition: `all .6s cubic-bezier(0.17, 0.55, 0.55, 1) ${.4 + ((i + 1) * .4)}`
-          }}
-          className='w-content m-auto'
-        />
-      ))}
-    </div>
+    <motion.div
+      ref={ref} 
+      className='flex flex-col max-w-3xl overflow-hidden gap-3 mx-auto pt-8'
+    >
+      <div className='flex flex-row gap-3 mx-auto'>
+        <PartnersList isReversed={false} />
+        <PartnersList isReversed={false} />
+      </div>
+      <div className='flex flex-row gap-3 mx-auto'>
+        <PartnersList isReversed={true} />
+        <PartnersList isReversed={true} />
+      </div>
+    </motion.div>
   )
 }
 

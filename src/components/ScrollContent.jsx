@@ -49,7 +49,7 @@ const ContentElement = ({ field, i }) => {
           <div className='mt-5 sm:mt-8 flex justify-center lg:justify-start gap-3'>
             <a
               href={field.photo}
-              className="px-7 py-4 relative z-0 flex items-center gap-2 overflow-hidden whitespace-nowrap rounded-lg border-[1px] 
+              className="px-7 py-4 relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap rounded-lg border-[1px] 
                 border-neutral-500 font-medium
                 text-slate-100 transition-all duration-300
                 before:absolute before:inset-0
@@ -66,13 +66,13 @@ const ContentElement = ({ field, i }) => {
             </a>
             <a
               href={field.photo}
-              className={`px-7 py-4 relative z-0 flex items-center gap-2 overflow-hidden whitespace-nowrap rounded-lg border-[1px] 
+              className={`px-7 py-4 relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap rounded-lg border-[1px] 
                 border-yellow-600 font-medium
                 text-slate-300 transition-all duration-300
                 before:absolute before:inset-0
                 before:-z-10 before:translate-x-[0%] before:translate-y-[0%]
                 before:scale-[2.5]
-                before:rounded-full before:bg-yellow-600
+                before:rounded-[100%] before:bg-yellow-600
                 before:transition-transform before:duration-1000
                 before:content-[&quot;&quot;]
                 hover:scale-105 hover:border-neutral-500 hover:text-slate-100
@@ -84,7 +84,7 @@ const ContentElement = ({ field, i }) => {
           </div>
         </div>
       </div>
-      {i % 2 === 0 && <ImageContent filename={field.image} imageAlt={field.alt} i={i} />}
+      {i % 2 === 0 && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
     </motion.div >
   )
 }

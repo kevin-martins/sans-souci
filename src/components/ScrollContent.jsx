@@ -37,8 +37,8 @@ const ContentElement = ({ field, i }) => {
     >
       {isOdd && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
       <div className='absolute top-1/2 right-1/2 -translate-y-1/2 translate-x-1/2 z-10
-        lg:relative lg:mb-auto lg:right-auto lg:translate-y-1/4 lg:translate-x-0 lg:w-1/2'>
-        <div className='flex flex-col text-center items-center rounded-lg px-2 sm:px-12 py-3 bg-slate-800/70 lg:bg-transparent'>
+        lg:relative lg:top-auto lg:right-auto lg:translate-y-0 lg:translate-x-0 lg:w-1/2'>
+        <div className='flex my-auto flex-col justify-center h-full rounded-lg px-2 sm:px-12 py-3 bg-slate-800/70 lg:bg-transparent'>
           <h1 className='text-2xl sm:text-4xl xl:text-6xl tracking-tight font-extrabold text-slate-100 lg:text-left'>
             <span className='block xl:inline'>
               {field.title}

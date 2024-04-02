@@ -1,40 +1,6 @@
-import React, { useRef } from 'react'
+import React from 'react'
 import { Helmet } from 'react-helmet-async'
-import { motion, useInView } from 'framer-motion'
-
-const sectionVariants = {
-  open: {
-    transform: 'translateY(0)',
-    opacity: 1,
-    transition: "all 0.7s cubic-bezier(0.17, 0.55, 0.55, 1)"
-  },
-  close: {
-    transform: 'translateY(100px)',
-    opacity: 0
-  }
-}
-
-const SlideText = ({ id, title, text }) => {
-  const ref = useRef(null)
-  const isInView = useInView(ref, { once: false })
-  return (
-    <motion.section
-      ref={ref}
-      id={id}
-      variants={sectionVariants}
-      animate={isInView ? 'open' : 'close'}
-      className='w-full mt-12 pb-10'
-    >
-      <h2 className='text-3xl md:text-5xl w-max mx-auto skew-x-12'>
-        {title}
-      </h2>
-      <div className='bg-indigo-600 w-24 md:w-32 mt-3 m-auto h-[.3px]' />
-      <p className='text-slate-400 mt-8 md:max-w-5xl px-12 text-sm md:text-lg mx-auto text-justify'>
-        {text}
-      </p>
-    </motion.section>
-  )
-}
+import TextSection from '../components/TextSection'
 
 const Domotics = () => {
   return (
@@ -44,7 +10,7 @@ const Domotics = () => {
         <meta name="description" content="Découvrez nos solutions domotiques pour rendre votre maison plus confortable, sécurisée et efficace. Explorez notre gamme de produits innovants, des volets roulants aux systèmes d'automatisation, conçus pour simplifier votre quotidien et améliorer votre qualité de vie." />
       </Helmet>
       <div>
-        <SlideText
+        <TextSection
           id='domotics'
           title='Solutions domotiques'
           text="Découvrez notre expertise en domotique et explorez les solutions innovantes 

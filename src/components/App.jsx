@@ -7,14 +7,24 @@ import Error404 from '../pages/Error404';
 import { HelmetProvider } from 'react-helmet-async';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import Domotics from '../pages/Domotics';
+import Digicods from '../pages/Digicods';
+import Alarms from '../pages/Alarms';
+import SolarShutters from '../pages/SolarShutters';
+import GarageDoors from '../pages/GarageDoors';
+import Shutters from '../pages/Shutters';
+import Pergolas from '../pages/Pergolas';
+import Blinds from '../pages/Blinds';
+import EntranceDoors from '../pages/EntranceDoors';
+import Windows from '../pages/Windows';
+import Showcases from '../pages/Showcases';
 
 export const App = () => {
-  const { scrollYProgress } = useScroll()
+  const { scrollYProgress } = useScroll();
   const scaleY = useSpring(scrollYProgress, {
     stiffness: 100,
     damping: 30,
     restDelta: 0.001
-  })
+  });
 
   return (
     <HelmetProvider>
@@ -28,6 +38,16 @@ export const App = () => {
                 <Routes>
                   <Route path="/" element={<Home />} />
                   <Route path="/domotique" element={<Domotics />} />
+                  <Route path="/digicode" element={<Digicods />} />
+                  <Route path="/alarme" element={<Alarms />} />
+                  <Route path="/volet-solaire" element={<SolarShutters />} />
+                  <Route path="/porte-garage" element={<GarageDoors />} />
+                  <Route path="/volet" element={<Shutters />} />
+                  <Route path="/pergolas" element={<Pergolas />} />
+                  <Route path="/store" element={<Blinds />} />
+                  <Route path="/porte-entree" element={<EntranceDoors />} />
+                  <Route path="/fenetre" element={<Windows />} />
+                  <Route path="/vitrine" element={<Showcases />} />
                   <Route path="galerie-photo" element={<PictureGallery />} />
                   <Route path="*" element={<Error404 />} />
                 </Routes>
@@ -37,6 +57,6 @@ export const App = () => {
         </main>
     </HelmetProvider>
   );
-}
+};
 
 export default App;

@@ -1,13 +1,24 @@
 import React from 'react';
-import { galeryImages } from '../constants/galery-pictures';
+import galeryImages from '../constants/galery-pictures';
 import { motion } from 'framer-motion';
 import { Helmet } from 'react-helmet-async';
 import { imagePath } from '../helpers/helpers';
 
+const wrapperVariants = {
+  hidden: { opacity: 0 },
+  show: {
+    opacity: 1,
+    transition: { staggerChildren: 0.15 }
+  }
+};
+
+const imageVariants = {
+  hidden: { opacity: 0 },
+  show: { opacity: 1 }
+};
+
 const PictureGallery = () => {
-  window.scrollTo({
-    top: 0
-  })
+  window.scrollTo({ top: 0 });
   return (
     <>
       <Helmet>
@@ -30,10 +41,9 @@ const PictureGallery = () => {
           />
         ))}
       </motion.section>
-      
     </>
-  )
-}
+  );
+};
 
 {/* <div className='relative z-0 flex items-center overflow-hidden rounded-lg scale-95
 transition-all duration-500 scale-95 hover:scale-100
@@ -67,16 +77,3 @@ hover:scale-100 hover:before:scale-y-[2.5]'
         </div> */}
 
 export default PictureGallery;
-
-const wrapperVariants = {
-  hidden: { opacity: 0 },
-  show: {
-    opacity: 1,
-    transition: { staggerChildren: 0.15 }
-  }
-}
-
-const imageVariants = {
-  hidden: { opacity: 0 },
-  show: { opacity: 1 }
-}

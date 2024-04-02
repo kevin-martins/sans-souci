@@ -1,8 +1,5 @@
-import { getIntervalYear } from "../helpers/helpers"
-
 import { Link } from 'react-router-dom'
 import React, { useState } from 'react'
-import { contacts } from "../constants/contacts"
 
 const VerticalLine = () => <div className="w-0.5 bg-slate-500 dark:bg-white/30" />
 
@@ -13,26 +10,53 @@ const Footer = () => {
   return (
     <footer className="pt-28 pb-20 mx-auto">
       <div className='flex lg:flex-row flex-col gap-12 max-w-6xl mx-auto'>
-        <div className="w-full m-auto text-center">
-          {/* <Image
-            src={'/logo.png'}
-            alt={'alt'}
-            width={50}
-            height={50}
-          /> */}
-          <Link to={contacts.location.to} className='sm:text-lg'>
-            {contacts.location.value}
-          </Link>
+        <div className="mx-auto">
+          <h3 className="font-semibold">Maison connectée</h3>
+          <ul className='mt-3 space-y-2'>
+            <li>
+              <Link to="/" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les systèmes domotiques">Solutions domotiques</Link>
+            </li>
+            <li>
+              <Link to="/" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les digicodes">Digicodes</Link>
+            </li>
+            <li>
+              <Link to="/" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les alarmes">Alarmes</Link>
+            </li>
+          </ul>
         </div>
-        <VerticalLine />
-        <div className="w-full mx-auto flex flex-col">
-          <h1 className="text-2xl">Contact</h1>
-          <Link to={contacts.tel.to} className="text-lg my-auto pl-5 pt-2">
-            {contacts.tel.value}
-          </Link>
-          <Link to={contacts.mail.to} className='pl-5 sm:text-lg'>
-            {contacts.mail.value}
-          </Link>
+        <div className="mx-auto">
+          <h3 className="font-semibold">Motorisations</h3>
+          <ul className='mt-3 space-y-2'>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les volets roulants solaires">Volet Roulant Solaire</Link>
+            </li>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les portes de garages">Porte de Garages</Link>
+            </li>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les volets roulants">Volet Roulants</Link>
+            </li>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les pergolas">Pergolas</Link>
+            </li>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les stores">Stores</Link>
+            </li>
+          </ul>
+        </div>
+        <div className="mx-auto">
+          <h3 className="font-semibold">Fermetures</h3>
+          <ul className='mt-3 space-y-2'>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les vitrines">Porte d'Entrée</Link>
+            </li>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les fenêtres">Fenêtres</Link>
+            </li>
+            <li>
+              <Link href="#" rel="nofollow" className="block text-sm text-slate-400 hover:text-slate-300" aria-label="Découvrir les vitrines">Vitrines</Link>
+            </li>
+          </ul>
         </div>
       </div>
       <div className="max-w-7xl mx-auto">

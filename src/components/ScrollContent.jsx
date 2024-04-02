@@ -1,13 +1,17 @@
-import React, { useRef } from 'react'
+import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
-import { businessFields } from '../constants/business-fields'
+import businessFields from '../constants/business-fields';
 import { imagePath } from '../helpers/helpers';
 import { Link } from 'react-router-dom';
 
 const ImageContent = ({ filename, imageAlt, i }) => (
   <div className='relative lg:w-1/2 px-2 lg:p-0'>
     <img
-      className={`object-cover rounded-lg sm:max-h-[500px] ${i % 2 === 0 ? 'picture-deformation-r lg:rounded-r-lg' : 'picture-deformation-l lg:rounded-l-lg'} `}
+      className={`${i % 2 === 0
+          ? 'picture-deformation-r lg:rounded-r-lg'
+          : 'picture-deformation-l lg:rounded-l-lg'
+        } object-cover rounded-lg sm:max-h-[500px]`
+      }
       src={imagePath(filename)}
       alt={imageAlt}
       loading='lazy'
@@ -23,7 +27,6 @@ const ContentElement = ({ field, i }) => {
   });
   const fromRight = useTransform(scrollYProgress, [0, 1], ['-50%', '0%']);
   const fromLeft = useTransform(scrollYProgress, [0, 1], ['50%', '0%']);
-
   const isOdd = i % 2 !== 0;
 
   return (

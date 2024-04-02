@@ -1,5 +1,6 @@
-import React, { useState } from 'react'
-import { AnimatePresence, motion } from 'framer-motion'
+import React, { useState } from 'react';
+import { AnimatePresence, motion } from 'framer-motion';
+import faqQuestions from '../constants/faq-questions';
 
 const questionVariants = {
   open: {
@@ -8,7 +9,7 @@ const questionVariants = {
   close: {
     color: "rgb(255, 255, 255)"
   }
-}
+};
 
 const arrowVariants = {
   open: {
@@ -19,13 +20,13 @@ const arrowVariants = {
     rotate: 0,
     color: "rgb(255, 255, 255)"
   }
-}
+};
 
 const QuestionAnswer = ({ question, answer }) => {
-  const [isClicked, setIsClicked] = useState(false)
+  const [isClicked, setIsClicked] = useState(false);
   const onClick = () => {
-    setIsClicked(prev => !prev)
-  }
+    setIsClicked(prev => !prev);
+  };
   return (
     <div className="border-b-[1px] border-b-slate-300">
       <button
@@ -59,27 +60,8 @@ const QuestionAnswer = ({ question, answer }) => {
         </motion.div>}
       </AnimatePresence>
     </div>
-  )
-}
-
-const data = [
-  {
-    question: "Comment prendre contact avec Fermeture Sans Souci ?",
-    answer: "Fermeture Sans Souci est joignable par téléphone au 01.60.88.94.94 ou par l'e-mail à l'adresse suivante: fermetures.sans.souci@gmail.com"
-  },
-  {
-    question: "Quels sont les horaires d’ouverture de Sans Souci ?",
-    answer: "Fermeture Sans Souci est ouvert du Lundi au Vendredi de 09:00 à 12:00 puis de 13:30 à 18:00 "
-  },
-  {
-    question: "Quels sont les avis des internautes à propos de Sans Souci ?",
-    answer: "D'après les avis Google Maps, les internautes sont très satisfait par l'intervention de Fermeture Sans Souci"
-  },
-  {
-    question: "Quelle est l'adresse de Sans Souci ?",
-    answer: "Sans Souci est situé au 75 Fontainebleau, 91100 Corbeil Essonnes"
-  }
-]
+  );
+};
 
 const FAQs = () => {
   return (
@@ -89,13 +71,13 @@ const FAQs = () => {
           <h3 className="mb-4 text-center text-3xl font-semibold">
             Questions fréquentes
           </h3>
-          {data.map((d, i) => (
-            <QuestionAnswer key={i} {...d} i={i} />
+          {faqQuestions.map((question, i) => (
+            <QuestionAnswer key={i} {...question} />
           ))}
         </div>
       </div>
     </div>
-  )
-}
+  );
+};
 
-export default FAQs
+export default FAQs;

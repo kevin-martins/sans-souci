@@ -1,4 +1,4 @@
-export const businessFields = [
+const businessFields = [
   {
     title: 'Une Véranda pour',
     highlight: "un Espace Convivial",// un Espace Lumineux et Convivial
@@ -44,7 +44,7 @@ export const businessFields = [
     highlight: 'un Accueil Chaleureux',// une Entrée Accueillante
     name: 'porte et portail',
     description: "Accueillez vos proches avec élégance et assurez à votre foyer la meilleur des protection. Nos portes et portails sur mesure allient sécurité et esthétique.",//  pour créer un accueil qui reflète votre style
-    filename: 'portail_1',
+    filename: 'portail_2',
     alt: "une porte d'entrée",
     photos: '/realisations/portes-et-portails',
     contact: '/contact#portes-et-portails',
@@ -54,9 +54,11 @@ export const businessFields = [
     highlight: 'Assurer votre Confort',// la Sécurité et le Confort, un Confort Assuré
     name: 'volet roulant',
     description: "Contrôlez la lumière et l'obscurité à votre convenance. Nos volets roulants offrent une solution pratique et élégante.",
-    filename: 'porte_entree_1',
+    filename: 'volet_roulant_2',
     alt: 'des volets',
     photos: '/realisations/volets-roulants',
     contact: '/contact#volets-roulants',
   },
-]
+];
+
+export default businessFields;

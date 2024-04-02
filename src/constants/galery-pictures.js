@@ -1,4 +1,4 @@
-export const galeryImages = [
+const galeryImages = [
   {
     filename: "fenetre_1",
     alt: "Image d'une fenêtre"
@@ -135,4 +135,6 @@ export const galeryImages = [
     filename: "pergola_2",
     alt: "Image d'une pergola"
   }
-]
+];
+
+export default galeryImages;

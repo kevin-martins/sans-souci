@@ -1,4 +1,4 @@
-export const partners = [
+const partners = [
   {
     filename: 'batistore',
     alt: 'logo de la marque Batistore'
@@ -23,4 +23,6 @@ export const partners = [
     filename: 'velux',
     alt: 'logo de la marque Velux'
   }
-]
+];
+
+export default partners;

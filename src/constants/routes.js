@@ -1,4 +1,4 @@
-export const routes = [
+const routes = [
   { value: 'Accueil', to: '/' },
   {
     value: "Secteur d'activité", to: '/realisations', champs: [
@@ -11,4 +11,6 @@ export const routes = [
     ]
   },
   { value: 'Contact', to: '/contact' },
-]
+];
+
+export default routes;

@@ -1,29 +1,30 @@
-import { motion, useAnimation, useInView, useScroll, useTransform } from 'framer-motion';
-import { businessFields } from '../constants/business-fields'
 import React, { useRef } from 'react'
+import { motion, useScroll, useTransform } from 'framer-motion';
+import { businessFields } from '../constants/business-fields'
 import { imagePath } from '../helpers/helpers';
+import { Link } from 'react-router-dom';
 
 const ImageContent = ({ filename, imageAlt, i }) => (
-  <div className='relative lg:w-1/2 px-2 md:px-10 lg:p-0'>
+  <div className='relative lg:w-1/2 px-2 lg:p-0'>
     <img
-      className={`object-cover rounded-lg ${i % 2 === 0 ? 'picture-deformation-r lg:rounded-r-lg' : 'picture-deformation-l lg:rounded-l-lg'} `}
+      className={`object-cover rounded-lg sm:max-h-[500px] ${i % 2 === 0 ? 'picture-deformation-r lg:rounded-r-lg' : 'picture-deformation-l lg:rounded-l-lg'} `}
       src={imagePath(filename)}
       alt={imageAlt}
       loading='lazy'
     />
   </div>
-)
+);
 
 const ContentElement = ({ field, i }) => {
-  const wrapperRef = useRef(null)
+  const wrapperRef = useRef(null);
   const { scrollYProgress } = useScroll({
     target: wrapperRef,
     offset: ['start end', 'center center']
-  })
-  const fromRight = useTransform(scrollYProgress, [0, 1], ['-50%', '0%'])
-  const fromLeft = useTransform(scrollYProgress, [0, 1], ['50%', '0%'])
+  });
+  const fromRight = useTransform(scrollYProgress, [0, 1], ['-50%', '0%']);
+  const fromLeft = useTransform(scrollYProgress, [0, 1], ['50%', '0%']);
 
-  const isOdd = i % 2 !== 0
+  const isOdd = i % 2 !== 0;
 
   return (
     <motion.div
@@ -32,9 +33,10 @@ const ContentElement = ({ field, i }) => {
       style={{ translateX: isOdd ? fromRight : fromLeft }}
     >
       {isOdd && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
-      <div className='absolute top-1/2 right-1/2 -translate-y-1/2 translate-x-1/2 lg:relative lg:top-auto lg:right-auto lg:translate-y-1/4 lg:translate-x-0 z-10 lg:w-1/2 '>
-        <div className='flex flex-col h-full text-center items-center rounded-lg px-12 py-3 bg-slate-800/70 lg:bg-transparent'>
-          <h1 className='text-4xl tracking-tight font-extrabold text-slate-100 lg:text-left xl:text-6xl'>
+      <div className='absolute top-1/2 right-1/2 -translate-y-1/2 translate-x-1/2 z-10
+        lg:relative lg:mb-auto lg:right-auto lg:translate-y-1/4 lg:translate-x-0 lg:w-1/2'>
+        <div className='flex flex-col text-center items-center rounded-lg px-2 sm:px-12 py-3 bg-slate-800/70 lg:bg-transparent'>
+          <h1 className='text-2xl sm:text-4xl xl:text-6xl tracking-tight font-extrabold text-slate-100 lg:text-left'>
             <span className='block xl:inline'>
               {field.title}
               {' '}
@@ -43,13 +45,13 @@ const ContentElement = ({ field, i }) => {
               {field.highlight}
             </span>
           </h1>
-          <p className='mt-3 text-xs sm:text-base mx-5 text-slate-200 lg:text-slate-400 sm:mt-5 md:text-lg sm:max-w-xl lg:text-left md:mt-5 xl:text-xl'>
+          <p className='mt-3 text-xs sm:text-base mx-5 text-slate-200 lg:text-slate-300 sm:mt-5 md:text-lg sm:max-w-xl lg:text-left md:mt-5 xl:text-xl'>
             {field.description}
           </p>
           <div className='mt-5 sm:mt-8 flex justify-center lg:justify-start gap-3'>
-            <a
-              href={field.photo}
-              className="px-7 py-4 relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap rounded-lg border-[1px] 
+            <Link
+              to={field.photo}
+              className="px-3 py-3 sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap border-[1px] 
                 border-neutral-500 font-medium
                 text-slate-100 transition-all duration-300
                 before:absolute before:inset-0
@@ -63,10 +65,10 @@ const ContentElement = ({ field, i }) => {
                 active:scale-100"
             >
               voir les photos
-            </a>
-            <a
-              href={field.photo}
-              className={`px-7 py-4 relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap rounded-lg border-[1px] 
+            </Link>
+            <Link
+              to={field.photo}
+              className={`px-3 py-3 sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap border-[1px] 
                 border-yellow-600 font-medium
                 text-slate-300 transition-all duration-300
                 before:absolute before:inset-0
@@ -80,14 +82,14 @@ const ContentElement = ({ field, i }) => {
                 active:scale-100`}
             >
               prendre contact
-            </a>
+            </Link>
           </div>
         </div>
       </div>
       {i % 2 === 0 && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
     </motion.div >
-  )
-}
+  );
+};
 
 const ScrollContent = () => {
   return (
@@ -98,7 +100,7 @@ const ScrollContent = () => {
         <ContentElement key={i} field={field} i={i} />
       ))}
     </motion.section>
-  )
-}
+  );
+};
 
 export default ScrollContent;

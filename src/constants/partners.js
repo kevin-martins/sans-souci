@@ -1,26 +1,26 @@
 export const partners = [
   {
-    url: 'batistore',
-    alt: 'logo de Batistore'
+    filename: 'batistore',
+    alt: 'logo de la marque Batistore'
   },
   {
-    url: 'somfy',
-    alt: 'logo de Somfy'
+    filename: 'somfy',
+    alt: 'logo de la marque Somfy'
   },
   {
-    url: 'janneau',
-    alt: 'logo de Janneau'
+    filename: 'janneau',
+    alt: 'logo de la marque Janneau'
   },
   {
-    url: 'gp-portail',
-    alt: 'logo de GP Portail'
+    filename: 'gp-portail',
+    alt: 'logo de la marque GP-Portail'
   },
   {
-    url: 'bubendorff',
-    alt: 'logo de Bubendordd'
+    filename: 'bubendorff',
+    alt: 'logo de la marque Bubendordd'
   },
   {
-    url: 'profalux',
-    alt: 'logo de Profalux'
+    filename: 'velux',
+    alt: 'logo de la marque Velux'
   }
 ]

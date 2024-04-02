@@ -343,14 +343,10 @@ const NavBar = () => {
             <NavBarElement navTitle='Contact' navLink='/contact' />
             <Link
               to={contacts.tel.to}
-              className="group w-fit transition-transform duration-300 active:scale-90 font-medium"
+              className="flex gap-2 border-[1px] p-2 rounded-lg border-white w-fit transition-transform duration-300 active:scale-90 font-medium hover:scale-110"
             >
-              <div
-                className="py-2 duration-300 flex gap-2 group-hover:scale-110"
-              >
-                <LuPhoneCall className='scale-125 my-auto' />
-                {contacts.tel.value}
-              </div>
+              <LuPhoneCall className='scale-125 my-auto' />
+              {contacts.tel.value}
             </Link>
           </div>
         </div>

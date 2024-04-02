@@ -2,23 +2,12 @@ import React, { useState } from 'react';
 import { AnimatePresence, motion } from 'framer-motion';
 import faqQuestions from '../constants/faq-questions';
 
-const questionVariants = {
-  open: {
-    color: "rgba(3, 6, 23, 0)"
-  },
-  close: {
-    color: "rgb(255, 255, 255)"
-  }
-};
-
 const arrowVariants = {
   open: {
     rotate: 180,
-    color: "rgb(124, 58, 237)"
   },
   close: {
     rotate: 0,
-    color: "rgb(255, 255, 255)"
   }
 };
 
@@ -33,13 +22,11 @@ const QuestionAnswer = ({ question, answer }) => {
         className="flex w-full items-center justify-between gap-4 py-6"
         onClick={onClick}
       >
-        <motion.span
-          variants={questionVariants}
-          animate={isClicked ? 'open': 'close' }
-          className="bg-gradient-to-r from-violet-600 to-indigo-600 bg-clip-text text-left text-lg font-medium"
+        <span
+          className={`text-left text-lg font-medium ${isClicked ? 'text-slate-300' : 'text-white'}`}
         >
           {question}
-        </motion.span>
+        </span>
         <motion.span
           variants={arrowVariants}
           animate={isClicked ? 'open': 'close' }
@@ -50,14 +37,16 @@ const QuestionAnswer = ({ question, answer }) => {
         </motion.span>
       </button>
       <AnimatePresence>
-        {isClicked && <motion.div
-          initial={{ height: 0, marginBottom: 0 }}
-          animate={{ height: "fit-content", marginBottom: 24 }}
-          exit={{ height: 0, marginBottom: 0 }}
-          className="overflow-hidden text-slate-300"
-        >
-          <p>{answer}</p>
-        </motion.div>}
+        {isClicked &&
+          <motion.div
+            initial={{ height: 0, marginBottom: 0 }}
+            animate={{ height: "fit-content", marginBottom: 24 }}
+            exit={{ height: 0, marginBottom: 0 }}
+            className="overflow-hidden text-slate-100"
+          >
+            <p>{answer}</p>
+          </motion.div>
+        }
       </AnimatePresence>
     </div>
   );

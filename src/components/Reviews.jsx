@@ -41,11 +41,11 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
     const rest = rating - Math.floor(rating);
     for (let i = 0; i < 5; i++) {
       if (i < Math.floor(rating)) {
-        stars.push(<Star fill={1} />);
+        stars.push(<Star key={i} fill={1} />);
       } else if  (i < Math.ceil(rating) && rest > 0) {
-        stars.push(<Star fill={rest} />);
+        stars.push(<Star key={i} fill={rest} />);
       } else {
-        stars.push(<Star fill={0} />);
+        stars.push(<Star key={i} fill={0} />);
       };
     };
     return stars;

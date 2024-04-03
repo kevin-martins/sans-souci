@@ -1,6 +1,6 @@
-import React from 'react'
-import { Helmet } from 'react-helmet-async'
-import TextSection from '../components/TextSection'
+import React from 'react';
+import { Helmet } from 'react-helmet-async';
+import TextSection from '../components/TextSection';
 
 const Domotics = () => {
   return (
@@ -23,7 +23,7 @@ const Domotics = () => {
         />
       </div>
     </>
-  )
-}
+  );
+};
 
-export default Domotics
+export default Domotics;

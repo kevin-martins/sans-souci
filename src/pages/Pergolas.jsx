@@ -1,11 +1,11 @@
-import React from 'react'
+import React from 'react';
 
 const Pergolas = () => {
   return (
     <div>
       
     </div>
-  )
-}
+  );
+};
 
-export default Pergolas
+export default Pergolas;

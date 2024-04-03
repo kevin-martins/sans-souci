@@ -1,11 +1,11 @@
-import React from 'react'
+import React from 'react';
 
 const Alarms = () => {
   return (
     <div>
       
     </div>
-  )
-}
+  );
+};
 
-export default Alarms
+export default Alarms;

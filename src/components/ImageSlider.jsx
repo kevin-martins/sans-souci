@@ -30,7 +30,6 @@ const swipePower = (offset, velocity) => {
 };
 
 const ImageSlider = ({ images, alts }) => {
-  console.log(images);
   const [[page, direction], setPage] = useState([0, 0]);
 
   const paginate = (newDirection) => {

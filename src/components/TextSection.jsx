@@ -14,8 +14,8 @@ const sectionVariants = {
 };
 
 export const TextSection = ({ id, title, text, ariaTitle, ariaText }) => {
-  const ref = useRef(null)
-  const isInView = useInView(ref, { once: false })
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: false });
   return (
     <motion.section
       ref={ref}

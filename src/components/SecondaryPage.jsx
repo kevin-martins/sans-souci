@@ -4,22 +4,21 @@ import TextSection from './TextSection';
 import ImageSlider from './ImageSlider';
 import Footer from '../components/Footer';
 
-const SecondaryPage = ({ helmet, textSection, data }) => {
+const SecondaryPage = (data) => {
   return (
     <>
       <Helmet>
-        <title>Fermeture Sans Souci - {helmet.title}</title>
-        <meta name="description" content={helmet.description} />
+        <title>Fermeture Sans Souci - {data.helmet.title}</title>
+        <meta name="description" content={data.helmet.description} />
       </Helmet>
       <div className='mt-36 mb-10'>
-        {/* <h1>Découvrez nos solutions domotique</h1> */}
         <TextSection
-          id={textSection.id}
-          title={textSection.title}
-          text={textSection.text}
+          id={data.textSection.id}
+          title={data.textSection.title}
+          text={data.textSection.text}
         />
         <div className="bg-white h-[600px] max-w-6xl mx-auto overflow-hidden">
-          <ImageSlider images={data.map(el => el.filename)} alts={data.map(el => el.alt)} />
+          <ImageSlider images={data.images.map(el => el.filename)} alts={data.images.map(el => el.alt)} />
         </div>
       </div>
       <Footer />

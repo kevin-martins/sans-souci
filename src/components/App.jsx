@@ -17,6 +17,7 @@ import Blinds from '../pages/Blinds';
 import EntranceDoors from '../pages/EntranceDoors';
 import Windows from '../pages/Windows';
 import Showcases from '../pages/Showcases';
+import ContactPage from '../pages/ContactPage';
 
 export const App = () => {
   const { scrollYProgress } = useScroll();
@@ -29,31 +30,32 @@ export const App = () => {
   return (
     <HelmetProvider>
       <main className='text-slate-100 bg-slate-800'>
-          <BrowserRouter>
-            <NavBar />
-            <div className='min-h-screen'>
-              <div className='container overflow-x-hidden mx-auto'>
-                <div className="fixed right-0 top-px w-1 h-screen bg-slate-700 origin-top" />
-                <motion.div className="fixed right-0 top-px w-1 h-screen bg-slate-200 origin-top" style={{ scaleY }} />
-                <Routes>
-                  <Route path="/" element={<Home />} />
-                  <Route path="/domotique" element={<Domotics />} />
-                  <Route path="/digicode" element={<Digicods />} />
-                  <Route path="/alarme" element={<Alarms />} />
-                  <Route path="/volet-solaire" element={<SolarShutters />} />
-                  <Route path="/porte-garage" element={<GarageDoors />} />
-                  <Route path="/volet" element={<Shutters />} />
-                  <Route path="/pergolas" element={<Pergolas />} />
-                  <Route path="/store" element={<Blinds />} />
-                  <Route path="/porte-entree" element={<EntranceDoors />} />
-                  <Route path="/fenetre" element={<Windows />} />
-                  <Route path="/vitrine" element={<Showcases />} />
-                  <Route path="galerie-photo" element={<PictureGallery />} />
-                  <Route path="*" element={<Error404 />} />
-                </Routes>
-              </div>
+        <BrowserRouter>
+          <NavBar />
+          <div className='min-h-screen'>
+            <div className='container overflow-x-hidden mx-auto'>
+              <div className="fixed right-0 top-px w-1 h-screen bg-slate-700 origin-top" />
+              <motion.div className="fixed right-0 top-px w-1 h-screen bg-slate-200 origin-top" style={{ scaleY }} />
+              <Routes>
+                <Route path="/" element={<Home />} />
+                <Route path="/domotique" element={<Domotics />} />
+                <Route path="/digicode" element={<Digicods />} />
+                <Route path="/alarme" element={<Alarms />} />
+                <Route path="/volet-solaire" element={<SolarShutters />} />
+                <Route path="/porte-garage" element={<GarageDoors />} />
+                <Route path="/volet" element={<Shutters />} />
+                <Route path="/pergolas" element={<Pergolas />} />
+                <Route path="/store" element={<Blinds />} />
+                <Route path="/porte-entree" element={<EntranceDoors />} />
+                <Route path="/fenetre" element={<Windows />} />
+                <Route path="/vitrine" element={<Showcases />} />
+                <Route path="/realisations" element={<PictureGallery />} />
+                <Route path="/contact" element={<ContactPage />} />
+                <Route path="*" element={<Error404 />} />
+              </Routes>
             </div>
-          </BrowserRouter>
+          </div>
+        </BrowserRouter>
         </main>
     </HelmetProvider>
   );

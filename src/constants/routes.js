@@ -44,7 +44,7 @@ export const realisationSection = {
       ]
     },
     {
-      title: "Motofisations",
+      title: "Motorisations",
       links: [
         { to: "/volet-solaire", text: "Volets Roulants Solaires", aria: "Volets Roulants Solaires" },
         { to: "/porte-garage", text: "Portes de Garages", aria: "Portes de Garages" },

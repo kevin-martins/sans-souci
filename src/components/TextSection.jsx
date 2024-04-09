@@ -1,5 +1,5 @@
-import React, { useRef } from 'react'
-import { motion, useInView } from 'framer-motion'
+import React, { useRef } from 'react';
+import { motion, useInView } from 'framer-motion';
 
 const sectionVariants = {
   open: {
@@ -11,7 +11,7 @@ const sectionVariants = {
     transform: 'translateY(100px)',
     opacity: 0
   }
-}
+};
 
 export const TextSection = ({ id, title, text, ariaTitle, ariaText }) => {
   const ref = useRef(null)
@@ -32,7 +32,7 @@ export const TextSection = ({ id, title, text, ariaTitle, ariaText }) => {
         {text}
       </p>
     </motion.section>
-  )
-}
+  );
+};
 
-export default TextSection
+export default TextSection;

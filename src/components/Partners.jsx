@@ -20,7 +20,7 @@ const PartnersList = ({ isReversed }) => {
           key={i}
           src={imagePath(partner.filename, 'logos', 'svg')}
           alt={partner.alt}
-          width={100}
+          width={125}
           variants={imgVariants}
           animate='open'
           className='w-content m-auto'
@@ -37,16 +37,16 @@ const Partners = () => {
   return (
     <motion.div
       ref={ref}
-      className='flex flex-col max-w-3xl overflow-hidden gap-3 mx-auto pt-8'
+      className='flex flex-row max-w-3xl flex-wrap gap-1 mx-auto pt-8'
     >
-      <div className='flex flex-row gap-3 mx-auto'>
+      {/* <div className='flex flex-row flew-wrap gap-3 mx-auto'> */}
         <PartnersList isReversed={false} />
-        <PartnersList isReversed={false} />
-      </div>
-      <div className='flex flex-row gap-3 mx-auto'>
+        {/* <PartnersList isReversed={false} /> */}
+      {/* </div> */}
+      {/* <div className='flex flex-row gap-3 mx-auto'>
         <PartnersList isReversed={true} />
         <PartnersList isReversed={true} />
-      </div>
+      </div> */}
     </motion.div>
   );
 };

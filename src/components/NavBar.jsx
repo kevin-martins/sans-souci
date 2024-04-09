@@ -235,7 +235,7 @@ const RealisationCard = () => (
     <div className="absolute -top-6 left-0 right-0 h-6 bg-transparent" />
     <div className="absolute left-1/2 top-0 h-4 w-4 -translate-x-1/2 -translate-y-1/2 rotate-45 bg-white" />
     <div className="grid w-full grid-cols-12 shadow-xl lg:w-[750px]">
-      <div className="col-span-12 flex flex-col justify-between bg-indigo-600 p-6 lg:col-span-4">
+      <div className="col-span-12 flex flex-col justify-between bg-indigo-700 p-6 lg:col-span-4">
         <div className="mb-6">
           <h2 className="mb-2 text-xl font-semibold text-white">{realisationSection.title}</h2>
           <p className="text-sm text-slate-100">{realisationSection.subtitle}</p>
@@ -243,8 +243,8 @@ const RealisationCard = () => (
       </div>
       <div className="col-span-12 grid grid-cols-2 gap-3 bg-white p-6 lg:col-span-8 lg:grid-cols-3">
         {realisationSection.routes.map(route => (
-          <section className='group space-y-3'>
-            <h3 className="font-semibold group-hover:text-indigo-400">{route.title}</h3>
+          <section className='space-y-3'>
+            <h3 className="font-semibold">{route.title}</h3>
             {route.links.map(link => (
               <Link
                 to={link.to}
@@ -338,8 +338,8 @@ const NavBar = () => {
         </div>
         <div className="hidden gap-6 lg:flex">
           <div className="flex items-center gap-6">
-            <NavBarElement navTitle='Accueil' navLink='/' JsxCard={AboutCard} />
-            <NavBarElement navTitle='Nos Réalisations' navLink='/galery-photo' JsxCard={RealisationCard} />
+            <NavBarElement navTitle='Accueil' navLink='/' />
+            <NavBarElement navTitle='Nos Réalisations' navLink='/realisations' JsxCard={RealisationCard} />
             <NavBarElement navTitle='Contact' navLink='/contact' />
             <Link
               to={contacts.tel.to}

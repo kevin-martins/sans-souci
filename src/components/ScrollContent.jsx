@@ -48,22 +48,22 @@ const ContentElement = ({ field, i }) => {
               {field.highlight}
             </span>
           </h1>
-          <p className='mt-3 text-xs sm:text-base mx-5 text-slate-200 lg:text-slate-300 sm:mt-5 md:text-lg sm:max-w-xl lg:text-left md:mt-5 xl:text-xl'>
+          <p className='mt-3 text-xs sm:text-base mx-5 text-slate-100 lg:text-slate-200 sm:mt-5 md:text-lg sm:max-w-xl lg:text-left md:mt-5 xl:text-xl'>
             {field.description}
           </p>
           <div className='mt-5 sm:mt-8 flex justify-center lg:justify-start gap-3'>
             <Link
               to={field.photo}
               className="px-3 py-3 sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap border-[1px] 
-                border-neutral-500 font-medium
+                border-slate-300 font-medium
                 text-slate-100 transition-all duration-300
                 before:absolute before:inset-0
                 before:-z-10 before:translate-y-[200%]
                 before:scale-[2.5]
-                before:rounded-[100%] before:bg-yellow-600
+                before:rounded-[100%] before:bg-slate-600
                 before:transition-transform before:duration-1000
                 before:content-[&quot;&quot;]
-                hover:scale-105 hover:border-yellow-600 hover:text-slate-300
+                hover:scale-105 hover:border-slate-600 hover:text-white
                 hover:before:translate-y-[0%]
                 active:scale-100"
             >
@@ -72,16 +72,16 @@ const ContentElement = ({ field, i }) => {
             <Link
               to={field.photo}
               className={`px-3 py-3 sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap border-[1px] 
-                border-yellow-600 font-medium
-                text-slate-300 transition-all duration-300
-                before:absolute before:inset-0
-                before:-z-10 before:translate-x-[0%] before:translate-y-[0%]
+              border-slate-600 font-medium
+              text-slate-100 transition-all duration-300
+                before:absolute before:inset-0 before:-z-10
+                before:translate-x-[0%] before:translate-y-[0%]
                 before:scale-[2.5]
-                before:rounded-[100%] before:bg-yellow-600
+                before:rounded-[100%] before:bg-slate-600
                 before:transition-transform before:duration-1000
                 before:content-[&quot;&quot;]
-                hover:scale-105 hover:border-neutral-500 hover:text-slate-100
-                hover:before:translate-y-[200%] hover:before:translate-x-[${isOdd ? '' : '-' }200%]
+                hover:scale-105 hover:border-slate-300 hover:text-slate-100
+                hover:before:translate-y-[-200%] hover:before:translate-x-[${isOdd ? '' : '-' }200%]
                 active:scale-100`}
             >
               prendre contact
@@ -89,7 +89,7 @@ const ContentElement = ({ field, i }) => {
           </div>
         </div>
       </div>
-      {i % 2 === 0 && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
+      {!isOdd && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
     </motion.div >
   );
 };

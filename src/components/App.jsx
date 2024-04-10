@@ -7,6 +7,7 @@ import { HelmetProvider } from 'react-helmet-async';
 import { motion, useScroll, useSpring } from 'framer-motion';
 import SecondaryPage from './SecondaryPage';
 import secondaryPageData from '../constants/secondary-pages';
+import ContactPage from '../pages/ContactPage';
 
 export const App = () => {
   const { scrollYProgress } = useScroll();
@@ -30,6 +31,7 @@ export const App = () => {
                 {secondaryPageData.map((route) => (
                   <Route key={route.name} path={`/${route.name}`} element={<SecondaryPage {...route.data} />} />
                 ))}
+                <Route path="/contact" element={<ContactPage />} />
                 <Route path="*" element={<Error404 />} />
               </Routes>
             </div>

@@ -1,4 +1,3 @@
-import React from 'react';
 import { Helmet } from 'react-helmet-async';
 import TextSection from './TextSection';
 import ImageSlider from './ImageSlider';

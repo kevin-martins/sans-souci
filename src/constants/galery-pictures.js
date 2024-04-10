@@ -1,21 +1,23 @@
 export const ImageType = {
-  WINDOW: "WINDOW",
-  // ALARM: "ALARM",
-  // BLIND: "BLIND",
-  // DIGICODE: "DIGICODE",
-  ENTRANCEDOOR: "ENTRANCEDOOR",
-  GARAGEDOOR: "GARAGEDOOR",
-  PERGOLA: "PERGOLA",
-  // SHOWCASE: "SHOWCASE",
-  SHUTTER: "SHUTTER",
-  // SOLARSHUTTER: "SOLARSHUTTER",
+  FENETRE: "FENETRE",
+  PORTAIL: "PORTAIL",
+  PORTEENTREE: "PORTEENTREE",
+  PORTEGARAGE: "PORTEGARAGE",
   VERANDA: "VERANDA",
-  PORTAL: "PORTAL"
+  VOLETROULANT: "VOLETROULANT",
+  PERGOLA: "PERGOLA",
+
+  DOMOTIQUE: "DOMOTIQUE",
+  ALARME: "ALARME",
+  STORE: "STORE",
+  DIGICODE: "DIGICODE",
+  VITRINE: "VITRINE",
+  VOLETSOLAIRE: "VOLETSOLAIRE",
 };
 
 const galeryImages = [
   {
-    type: ImageType.WINDOW,
+    type: ImageType.FENETRE,
     name: "fenêtre",
     images: [
       {
@@ -61,7 +63,7 @@ const galeryImages = [
     ],
   },
   {
-    type: ImageType.PORTAL,
+    type: ImageType.PORTAIL,
     name: "portail",
     images: [
       {
@@ -79,7 +81,7 @@ const galeryImages = [
     ],
   },
   {
-    type: ImageType.ENTRANCEDOOR,
+    type: ImageType.PORTEENTREE,
     name: "porte d'entrée",
     images: [
       {
@@ -97,7 +99,7 @@ const galeryImages = [
     ],
   },
   {
-    type: ImageType.GARAGEDOOR,
+    type: ImageType.PORTEGARAGE,
     name: "porte de garage",
     images: [
       {
@@ -145,7 +147,7 @@ const galeryImages = [
     ],
   },
   {
-    type: ImageType.SHUTTER,
+    type: ImageType.VOLETROULANT,
     name: "volet roulant",
     images: [
       {
@@ -176,6 +178,90 @@ const galeryImages = [
   },
   {
     type: ImageType.PERGOLA,
+    name: "pergolas",
+    images: [
+      {
+        filename: "pergola_1",
+        alt: "Image d'une pergola"
+      },
+      {
+        filename: "pergola_2",
+        alt: "Image d'une pergola"
+      }
+    ],
+  },
+  {
+    type: ImageType.DOMOTIQUE,
+    name: "pergolas",
+    images: [
+      {
+        filename: "pergola_1",
+        alt: "Image d'une pergola"
+      },
+      {
+        filename: "pergola_2",
+        alt: "Image d'une pergola"
+      }
+    ],
+  },
+  {
+    type: ImageType.ALARME,
+    name: "pergolas",
+    images: [
+      {
+        filename: "pergola_1",
+        alt: "Image d'une pergola"
+      },
+      {
+        filename: "pergola_2",
+        alt: "Image d'une pergola"
+      }
+    ],
+  },
+  {
+    type: ImageType.STORE,
+    name: "pergolas",
+    images: [
+      {
+        filename: "pergola_1",
+        alt: "Image d'une pergola"
+      },
+      {
+        filename: "pergola_2",
+        alt: "Image d'une pergola"
+      }
+    ],
+  },
+  {
+    type: ImageType.DIGICODE,
+    name: "pergolas",
+    images: [
+      {
+        filename: "pergola_1",
+        alt: "Image d'une pergola"
+      },
+      {
+        filename: "pergola_2",
+        alt: "Image d'une pergola"
+      }
+    ],
+  },
+  {
+    type: ImageType.VITRINE,
+    name: "pergolas",
+    images: [
+      {
+        filename: "pergola_1",
+        alt: "Image d'une pergola"
+      },
+      {
+        filename: "pergola_2",
+        alt: "Image d'une pergola"
+      }
+    ],
+  },
+  {
+    type: ImageType.VOLETSOLAIRE,
     name: "pergolas",
     images: [
       {

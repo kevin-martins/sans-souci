@@ -13,14 +13,14 @@ const arrowVariants = {
 
 const QuestionAnswer = ({ question, answer }) => {
   const [isClicked, setIsClicked] = useState(false);
-  const onClick = () => {
+  const handleClick = () => {
     setIsClicked(prev => !prev);
   };
   return (
     <div className="border-b-[1px] border-b-slate-300">
       <button
         className="flex w-full items-center justify-between gap-4 py-6"
-        onClick={onClick}
+        onClick={handleClick}
       >
         <span
           className={`text-left text-lg font-medium ${isClicked ? 'text-slate-300' : 'text-white'}`}

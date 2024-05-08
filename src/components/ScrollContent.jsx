@@ -23,10 +23,11 @@ const ContentElement = ({ field, i }) => {
   const wrapperRef = useRef(null);
   const { scrollYProgress } = useScroll({
     target: wrapperRef,
-    offset: ['start end', 'center center']
+    offset: ['start end', 'center center'],
+    once: true
   });
-  const fromRight = useTransform(scrollYProgress, [0, 1], ['-50%', '0%']);
-  const fromLeft = useTransform(scrollYProgress, [0, 1], ['50%', '0%']);
+  const fromRight = useTransform(scrollYProgress, [0, .8], ['-50%', '0%']);
+  const fromLeft = useTransform(scrollYProgress, [0, .8], ['50%', '0%']);
   const isOdd = i % 2 !== 0;
 
   return (

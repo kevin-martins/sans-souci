@@ -1,5 +1,8 @@
 import React from 'react'
 import { imagePath } from '../helpers/helpers';
+import { Link } from 'react-router-dom';
+import TextSection from './TextSection';
+import { CgProfile } from 'react-icons/cg';
 
 const Star = ({ fill }) => {
   return (
@@ -52,7 +55,9 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
   };
 
   return (
-    <div className="relative w-96 p-4 shadow-md transform hover:translate-x-1 hover:-translate-y-1 transition duration-300 bg-slate-900 rounded-lg">
+    <Link to='https://www.google.com/maps/place/Sans+Souci/@48.5968096,2.4723074,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e721459d8ff9:0x43a741105f3ef661!8m2!3d48.5968096!4d2.4748877!16s%2Fg%2F11hcdw44_2?entry=ttu'
+      className="relative mx-auto w-96 p-4 transform hover:translate-x-1 hover:-translate-y-1 transition duration-300 bg-slate-900 rounded-lg m-3 hover:shadow-[-6px_6px_2px_black]"
+    >
       <div className="flex items-center mb-2">
         <img width={60} className="rounded-full mr-2" src={userProfile} alt="User Profile" loading='lazy' />
         <div className=''>
@@ -64,7 +69,7 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
         </div>
       </div>
       <p className="text-sm text-slate-200">{feedback}</p>
-    </div>
+    </Link>
   );
 };
 
@@ -115,18 +120,29 @@ const reviews = [
 
 const Reviews = () => {
   return (
-    <section className="w-max flex gap-3 mx-auto">
-      {reviews.sort(function(){ return 0.5 - Math.random() }).splice(0, 3).map((review, i) => (
-        <CustomerReview
-          key={i}
-          rating={review.rating}
-          username={review.username}
-          userProfile={imagePath('veranda_1')}
-          publishedTime={review.publishedTime}
-          feedback={review.feedback}
-        />
-      ))}
-    </section>
+    <div className='w-full'>
+      <TextSection
+        id='review'
+        title="Des Clients Satisfaits !"
+        text="Chez Fermetures Sans-souci, la satisfaction de nos clients est notre priorité absolue. Nous sommes fiers de fournir un service exceptionnel et de répondre aux besoins de nos clients de manière efficace et professionnelle. Découvrez ce que nos clients satisfaits ont à dire sur leur expérience avec Fermetures Sans-souci."
+      />
+      <section className="max-w-5xl mx-auto flex flex-wrap px-10 mt-14">
+        {reviews
+          .sort(() => 0.5 - Math.random())
+          .splice(0, 3)
+          .map((review, i) => (
+            <CustomerReview
+              key={i}
+              rating={review.rating}
+              username={review.username}
+              userProfile={imagePath('veranda_1')}
+              publishedTime={review.publishedTime}
+              feedback={review.feedback}
+            />
+          ))
+        }
+      </section>
+    </div>
   );
 };
 

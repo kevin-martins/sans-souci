@@ -1,8 +1,8 @@
 import { Link } from 'react-router-dom'
 import { realisationSection } from '../constants/routes'
 
-const VerticalLine = () => <div className="w-[.5px] h-full bg-slate-500 dark:bg-white/30" />
-const HorizontalLine = () => <div className="h-[.5px] bg-slate-500 dark:bg-white/30 mt-20 shadow-[0px_0px_12px_white]" />
+const VerticalLine = () => <hr className="w-[.5px] h-full bg-slate-400" />
+const HorizontalLine = () => <hr className="h-[.5px] bg-slate-500 dark:bg-white/30 mt-20 shadow-[0px_0px_12px_white]" />
 
 const Footer = () => {
   const currentYear = new Date().getFullYear();
@@ -10,9 +10,9 @@ const Footer = () => {
     <footer className="pt-28 pb-20 mx-auto text-center">
       <div className='flex lg:flex-row max-w-2xl flex-col gap-1 mx-auto'>
         {realisationSection.routes.map((route, i) => (
-          <div key={i} className='flex w-full flex-row mx-auto'>
+          <div key={route.title} className='flex w-full flex-row mx-auto'>
             <div className="space-y-2 mx-auto">
-              <h3 className="font-semibold mb-3">{route.title}</h3>
+              <div className="font-semibold mb-3">{route.title}</div>
               {route.links.map(link => (
                 <Link
                   key={link.to}
@@ -31,8 +31,8 @@ const Footer = () => {
       </div>
       <div className="max-w-7xl mx-auto">
         <HorizontalLine />
-        <p className="mt-4 text-lg">Fermeture Sans Souci &copy; {currentYear}</p>
-        <span className='text-slate-300 text-xs '>Tout droit réservé</span>
+        <div className="mt-4 text-lg">Fermeture Sans Souci &copy; {currentYear}</div>
+        <div className='text-slate-300 text-xs '>Tout droit réservé</div>
       </div>
     </footer>
   )

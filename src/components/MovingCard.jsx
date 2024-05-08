@@ -5,7 +5,7 @@ import contacts from "../constants/contacts";
 const ROTATION_RANGE = 25;
 const HALF_ROTATION_RANGE = ROTATION_RANGE / 2;
 
-const MovingCard = ({ children }) => {
+const MovingCard = () => {
   const ref = useRef(null);
 
   const [rotateX, setRotateX] = useState(0);
@@ -48,7 +48,7 @@ const MovingCard = ({ children }) => {
         rotateX,
         rotateY,
       }}
-      className="relative hidden lg:block h-44 lg:h-[350px] lg:w-[548px] sm:w-96 mx-auto w-80 rounded-xl bg-slate-900/70 "// lg:w-[45rem] sm:w-[30rem] xs:w-[25rem] w-72 
+      className="relative hidden sm:block sm:h-[350px] sm:w-[548px] mx-auto rounded-xl bg-slate-900/70"// lg:w-[45rem] sm:w-[30rem] xs:w-[25rem] w-72 
     >
       <div
         style={{
@@ -59,7 +59,7 @@ const MovingCard = ({ children }) => {
       >
         <img
           src={process.env.PUBLIC_URL + "/logo.png"}
-          alt="ddd"
+          alt="carte de visite l'entreprise Fermetures Sans-souci"
           style={{
             width: "100%",
             height: "100%",

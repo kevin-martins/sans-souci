@@ -1,17 +1,16 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import contacts from '../constants/contacts';
 
 const Error404 = () => {
   return (
     <div className='grid place-content-center h-screen'>
       <div className=''>
-        <h1 className='text-3xl text-white'>
+        <h1 className='text-5xl text-white'>
           Erreur 404
         </h1>
-        <p className='text-slate-300'>Fermeture Sans-Souci n'exerce pas dans cette catégorie</p>
+        <p className='text-slate-300 text-lg'>Fermeture Sans-Souci n'exerce pas dans cette catégorie</p>
         <Link
-          to={contacts.tel.to}
+          to='/'
           className="px-3 py-3 w-fit sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden whitespace-nowrap border-[1px] 
             border-neutral-500 font-medium text-slate-100 transition-all duration-500 hover:text-black
             before:absolute before:inset-0
@@ -24,7 +23,7 @@ const Error404 = () => {
             hover:before:translate-y-[0%]
             active:scale-100"
         >
-          voir les photos
+          retour à l'accueil
         </Link>
       </div>
     </div>

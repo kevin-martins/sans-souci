@@ -23,28 +23,34 @@ const PictureGallery = () => {
     <>
       <Helmet>
         <title>Fermeture Sans Souci - Votre professionnel de la fermeture en Essonnes</title>
-        <meta name="description" content="Voici nos réalisations ! Faites le choix de nos prochains travaux parmis notre grande gamme de partenaires." />
+        <meta name="description" content="Voici nos réalisations ! Faites le choix de vos prochains travaux parmis notre grande gamme de partenaires." />
       </Helmet>
-      <div className='pt-20 px-20'>
-        {galeryImages.map((content, i) => (
-          <div key={i} className='p-10'>
-            <h1>{content.name}</h1>
-            <motion.div
+      <div className='pt-20 mx-auto max-w-fit'>
+        {galeryImages.map(content => (
+          <div key={content.name} className='p-10'>
+            <h2>{content.name}</h2>
+            <motion.ul
               variants={wrapperVariants}
               initial='hidden'
               animate='show'
-              className='grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6'
+              className='grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6'
             >
-              {content.images.map((img, i) => (
-                <motion.img
-                  key={i}
-                  variants={imageVariants}
-                  src={imagePath(img.filename)}
-                  alt={img.alt}
-                  className='hover:rounded-lg ease-in-out transition-all duration-500 scale-95 hover:scale-105'
-                />
+              {content.images.map(img => (
+                <li
+                  key={img.filename}
+                  className='w-[250px] h-[250px]'
+                >
+                  <motion.img
+                    variants={imageVariants}
+                    src={imagePath(img.filename)}
+                    alt={img.alt}
+                    width={250}
+                    height={250}
+                    className='hover:rounded-lg shadow rounded ease-in-out transition-all duration-500 scale-95 hover:scale-105 object-cover w-full h-full'
+                  />
+                </li>
               ))}
-            </motion.div>
+            </motion.ul>
           </div>
         ))}
       </div>

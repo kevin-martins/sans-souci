@@ -3,32 +3,33 @@ import { motion, useInView } from 'framer-motion';
 
 const sectionVariants = {
   open: {
-    transform: 'translateY(0)',
+    y: 0,
     opacity: 1,
-    transition: "all 0.7s cubic-bezier(0.17, 0.55, 0.55, 1)"
+    transition: { duration: .6 }
   },
   close: {
-    transform: 'translateY(100px)',
+    y: 100,
     opacity: 0
   }
 };
 
 export const TextSection = ({ id, title, text, ariaTitle, ariaText }) => {
   const ref = useRef(null);
-  const isInView = useInView(ref, { once: false });
+  const isInView = useInView(ref, { once: true });
   return (
     <motion.section
-      ref={ref}
       id={id}
+      ref={ref}
       variants={sectionVariants}
-      animate={isInView ? 'open' : 'close'}
+      initial='close'
+      animate={isInView && 'open'}
       className='w-full mt-12 pb-10'
     >
-      <h1 className='text-xl sm:text-3xl md:text-5xl w-max mx-auto skew-x-12' aria-label={ariaTitle}>
+      <h2 className='text-xl sm:text-3xl md:text-5xl w-max mx-auto skew-x-12' aria-label={ariaTitle}>
         {title}
-      </h1>
-      <div className='bg-indigo-600 w-24 md:w-32 mt-3 m-auto h-[.3px]' role="separator" aria-label="Divider" />
-      <p className='text-slate-300 mt-8 md:max-w-5xl px-12 text-sm md:text-lg mx-auto text-justify' aria-label={ariaText}>
+      </h2>
+      <hr className='border-b-px border-indigo-600 w-24 md:w-32 mt-3 m-auto' aria-label="Divider" />
+      <p className='text-slate-300 mt-16 md:max-w-5xl px-12 text-sm md:text-lg mx-auto text-justify' aria-label={ariaText}>
         {text}
       </p>
     </motion.section>

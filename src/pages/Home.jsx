@@ -5,28 +5,28 @@ import ScrollContent from '../components/ScrollContent';
 import Partners from '../components/Partners';
 import TextSection from '../components/TextSection';
 import Reviews from '../components/Reviews';
-import HomeCard from '../components/HomeCard';
 import { RiCheckLine } from 'react-icons/ri';
 import { Helmet } from 'react-helmet-async';
 import FAQs from '../components/FAQs';
 import { motion } from 'framer-motion';
-import { getDiffYear } from '../helpers/helpers';
+import { getDiffYear, imagePath } from '../helpers/helpers';
+import contacts from '../constants/contacts';
 
 const data = [
   {
-    text: "Devis gratuit 100% gratuit !",
+    text: "Devis 100% gratuit !",
   },
   {
-    text: "Installation et paramétrage d'alarmes et de systèmes domotiques",
+    text: "Installation de systèmes domotiques.",
   },
   {
-    text: "Remplacement de vitres et vitrines",
+    text: "Remplacement de fenêtres, velux, vitres et vitrines.",
   },
   {
-    text: "Pose, réglage et réparation de store et volet roulant",
+    text: "Pose, réglage et réparation de store et volet roulant.",
   },
   {
-    text: "Intervention en urgence 24/24",
+    text: "Intervention en urgence !",
   }
 ];
 
@@ -60,24 +60,27 @@ const Home = () => {
         <title>Fermeture Sans Souci - Votre professionnel de la fermeture en Essonnes</title>
         <meta name="description" content="Devis gratuit 100% gratuit ! Installation et paramétrage d'alarmes et de systèmes domotiques. Remplacement de vitres et vitrines. Pose, réglage et réparation de store et volet roulant. Intervention en urgence 24/24." />
       </Helmet>
-      <div className="grid lg:grid-cols-2 h-screen place-content-center lg:px-4 lg:py-20 px-2">
-        <section className='lg:m-auto'>
-          <h1 className='md:text-3xl text-2xl scale-y-125'>Fermeture Sans Souci,</h1>
-          <h2 className='md:text-xl text-sm'>Votre professionnel de la fermeture en Essonnes</h2>
+      <div className="grid xl:grid-cols-2 place-content-center max-w-[1024px] mx-auto h-screen lg:px-4 lg:py-20 px-2">
+        <img
+          src={imagePath('unnamed')}
+          alt=''
+          className='absolute top-0 left-0 w-full h-full object-cover'
+        />
+        <section className='sm:mt-auto mx-auto sm:mb-14 xl:m-auto z-10'>
+          <h1 className='sm:text-3xl text-5xl scale-y-125 font-[Garamond]'>Fermeture Sans Souci,</h1>
+          <h2 className='sm:text-xl text-sm'>Votre professionnel de la fermeture en Essonnes</h2>
           <motion.ul
             variants={wrapperVariants}
             initial='hidden'
             animate='show'
-            className='flex flex-col z-10 text-slate-200 md:text-base text-xs'
+            className='flex flex-col z-10 text-slate-200 sm:text-base text-xs'
           >
             {data.map((d, i) => (
               <Elements key={i} {...d} />
             ))}
           </motion.ul>
         </section>
-        <MovingCard>
-          <HomeCard />
-        </MovingCard>
+        <MovingCard />
       </div>
       <TextSection
         id='company'
@@ -100,6 +103,7 @@ const Home = () => {
       <Partners />
       <Reviews />
       <FAQs />
+      <a href={contacts.tel.to} className='text-2xl block px-5 py-2 bg-black rounded-lg w-fit mx-auto'>Appeler</a>
       <Footer />
     </>
   );

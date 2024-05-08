@@ -4,11 +4,13 @@ import ImageSlider from './ImageSlider';
 import Footer from '../components/Footer';
 
 const SecondaryPage = (data) => {
+  window.scrollTo(0, 0);
   return (
     <>
       <Helmet>
         <title>Fermeture Sans Souci - {data.helmet.title}</title>
         <meta name="description" content={data.helmet.description} />
+        <meta name="keywords" content={data.helmet.keywords} />
       </Helmet>
       <div className='mt-36 mb-10'>
         <TextSection

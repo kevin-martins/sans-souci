@@ -6,13 +6,13 @@ export const ImageType = {
   VERANDA: "VERANDA",
   VOLETROULANT: "VOLETROULANT",
   PERGOLA: "PERGOLA",
-
-  DOMOTIQUE: "DOMOTIQUE",
-  ALARME: "ALARME",
   STORE: "STORE",
-  DIGICODE: "DIGICODE",
-  VITRINE: "VITRINE",
-  VOLETSOLAIRE: "VOLETSOLAIRE",
+
+  TELECOMMANDE: "TELECOMMANDE",
+  // ALARME: "ALARME",
+  // DIGICODE: "DIGICODE",
+  // VITRINE: "VITRINE",
+  // VOLETSOLAIRE: "VOLETSOLAIRE",
 };
 
 const galeryImages = [
@@ -64,7 +64,7 @@ const galeryImages = [
   },
   {
     type: ImageType.PORTAIL,
-    name: "portail",
+    name: "portails",
     images: [
       {
         filename: "portail_1",
@@ -82,25 +82,21 @@ const galeryImages = [
   },
   {
     type: ImageType.PORTEENTREE,
-    name: "porte d'entrée",
+    name: "portes d'entrée",
     images: [
       {
+        filename: "porte_entree_1",
+        alt: "Image d'une porte d'entrée"
+      },
+      {
         filename: "porte_entree_2",
-        alt: "Image d'une porte d'entrée"
-      },
-      {
-        filename: "porte_entree_3",
-        alt: "Image d'une porte d'entrée"
-      },
-      {
-        filename: "porte_entree_4",
         alt: "Image d'une porte d'entrée"
       }
     ],
   },
   {
     type: ImageType.PORTEGARAGE,
-    name: "porte de garage",
+    name: "portes de garage",
     images: [
       {
         filename: "porte_garage_1",
@@ -117,12 +113,20 @@ const galeryImages = [
       {
         filename: "porte_garage_4",
         alt: "Image d'une porte de garage"
+      },
+      {
+        filename: "porte_garage_5",
+        alt: "Image d'une porte de garage"
+      },
+      {
+        filename: "porte_garage_6",
+        alt: "Image d'une porte de garage"
       }
     ],
   },
   {
     type: ImageType.VERANDA,
-    name: "veranda",
+    name: "verandas",
     images: [
       {
         filename: "veranda_1",
@@ -148,7 +152,7 @@ const galeryImages = [
   },
   {
     type: ImageType.VOLETROULANT,
-    name: "volet roulant",
+    name: "volets roulants",
     images: [
       {
         filename: "volet_roulant_1",
@@ -173,25 +177,19 @@ const galeryImages = [
       {
         filename: "volet_roulant_6",
         alt: "Image d'un volet roulant"
+      },
+      {
+        filename: "volet_roulant_7",
+        alt: "Image d'un volet roulant"
+      },
+      {
+        filename: "volet_roulant_8",
+        alt: "Image d'un volet roulant"
       }
     ],
   },
   {
     type: ImageType.PERGOLA,
-    name: "pergolas",
-    images: [
-      {
-        filename: "pergola_1",
-        alt: "Image d'une pergola"
-      },
-      {
-        filename: "pergola_2",
-        alt: "Image d'une pergola"
-      }
-    ],
-  },
-  {
-    type: ImageType.DOMOTIQUE,
     name: "pergolas",
     images: [
       {
@@ -220,57 +218,41 @@ const galeryImages = [
   },
   {
     type: ImageType.STORE,
-    name: "pergolas",
+    name: "stores",
     images: [
       {
-        filename: "pergola_1",
-        alt: "Image d'une pergola"
+        filename: "store_1",
+        alt: "Image d'un store"
       },
       {
-        filename: "pergola_2",
-        alt: "Image d'une pergola"
+        filename: "store_2",
+        alt: "Image d'un store"
+      },
+      {
+        filename: "store_3",
+        alt: "Image d'un store"
+      },
+      {
+        filename: "store_4",
+        alt: "Image d'un store"
       }
     ],
   },
   {
-    type: ImageType.DIGICODE,
-    name: "pergolas",
+    type: ImageType.TELECOMMANDE,
+    name: "telecommandes",
     images: [
       {
-        filename: "pergola_1",
-        alt: "Image d'une pergola"
+        filename: "telecommande_1",
+        alt: "Image d'une telecommande"
       },
       {
-        filename: "pergola_2",
-        alt: "Image d'une pergola"
-      }
-    ],
-  },
-  {
-    type: ImageType.VITRINE,
-    name: "pergolas",
-    images: [
-      {
-        filename: "pergola_1",
-        alt: "Image d'une pergola"
+        filename: "telecommande_2",
+        alt: "Image d'une telecommande"
       },
       {
-        filename: "pergola_2",
-        alt: "Image d'une pergola"
-      }
-    ],
-  },
-  {
-    type: ImageType.VOLETSOLAIRE,
-    name: "pergolas",
-    images: [
-      {
-        filename: "pergola_1",
-        alt: "Image d'une pergola"
-      },
-      {
-        filename: "pergola_2",
-        alt: "Image d'une pergola"
+        filename: "telecommande_3",
+        alt: "Image d'une telecommande"
       }
     ],
   }

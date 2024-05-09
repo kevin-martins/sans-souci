@@ -19,12 +19,12 @@ const secondaryPageData = [
     name: 'telecommandes',// to complete
     data: {
       helmet: {
-        title: "Domotique",
+        title: "Telecommandes",
         description: "Découvrez nos solutions domotiques pour rendre votre maison plus intelligente et connectée. Contrôlez vos équipements électriques, de sécurité et de confort à distance, pour une vie quotidienne plus facile et plus sécurisée.",
         keywords: "domotique, domotique maison, maison connectée, installation domotique"
 
       },
-      title: "Domotique",
+      title: "Telecommandes",
       description: "Transformez votre maison en maison connectée avec notre gamme de solutions domotiques. Contrôlez l'éclairage, le chauffage, les volets et bien plus encore depuis votre smartphone ou votre tablette. Profitez d'une vie plus confortable, sécurisée et économe en énergie grâce à la domotique.",
       images: galeryImages.find(element => element.type === ImageType.DOMOTIQUE).images
     }
@@ -95,7 +95,7 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'portes-entree',
+    name: 'portes-entrees',
     data: {
       helmet: {
         title: "Nos portes d'entrée",

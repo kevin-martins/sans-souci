@@ -14,7 +14,7 @@ export const realisationSection = {
     {
       title: "Motorisations",
       links: [
-        { to: "/porte-garagse", text: "Portes de Garage" },
+        { to: "/portes-garage", text: "Portes de Garage" },
         { to: "/volets-roulants", text: "Volets Roulants" },
         { to: "/stores", text: "Stores"  }
       ]

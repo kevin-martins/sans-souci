@@ -1,8 +1,8 @@
 import React from 'react'
-import { imagePath } from '../helpers/helpers';
-import { Link } from 'react-router-dom';
-import TextSection from './TextSection';
-import { CgProfile } from 'react-icons/cg';
+import { imagePath } from '../helpers/helpers'
+import { Link } from 'react-router-dom'
+import TextSection from './TextSection'
+import { FaUser } from 'react-icons/fa'
 
 const Star = ({ fill }) => {
   return (
@@ -14,14 +14,14 @@ const Star = ({ fill }) => {
       </mask>
       <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" fill="#FACC15" mask={`url(#fillMask${fill})`} />
     </svg>
-  );
-};
+  )
+}
 
 const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback }) => {
   const calculateTimeSincePublished = (publishedTime) => {
-    const currentTime = new Date();
-    const reviewTime = new Date(publishedTime);
-    const difference = Math.floor((currentTime - reviewTime) / (1000 * 60 * 60 * 24));
+    const currentTime = new Date()
+    const reviewTime = new Date(publishedTime)
+    const difference = Math.floor((currentTime - reviewTime) / (1000 * 60 * 60 * 24))
     switch (true) {
       case difference === 0: return "Aujourd'hui"
       case difference === 1: return "Il y a 1 jour"
@@ -34,32 +34,32 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
         return months === 1 ? 'Il y a 1 mois' : `Il y a ${months} mois`
       default:
         const years = Math.floor(difference / 365);
-        return years === 1 ? 'Il y a 1 an' : `Il y a ${years} ans`;
-    };
-  };
-  const formattedTime = calculateTimeSincePublished(publishedTime);
+        return years === 1 ? 'Il y a 1 an' : `Il y a ${years} ans`
+    }
+  }
+  const formattedTime = calculateTimeSincePublished(publishedTime)
 
   const renderStars = (rating) => {
-    const stars = [];
-    const rest = rating - Math.floor(rating);
+    const stars = []
+    const rest = rating - Math.floor(rating)
     for (let i = 0; i < 5; i++) {
       if (i < Math.floor(rating)) {
-        stars.push(<Star key={i} fill={1} />);
+        stars.push(<Star key={i} fill={1} />)
       } else if  (i < Math.ceil(rating) && rest > 0) {
-        stars.push(<Star key={i} fill={rest} />);
+        stars.push(<Star key={i} fill={rest} />)
       } else {
-        stars.push(<Star key={i} fill={0} />);
+        stars.push(<Star key={i} fill={0} />)
       };
     };
-    return stars;
-  };
+    return stars
+  }
 
   return (
     <Link to='https://www.google.com/maps/place/Sans+Souci/@48.5968096,2.4723074,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e721459d8ff9:0x43a741105f3ef661!8m2!3d48.5968096!4d2.4748877!16s%2Fg%2F11hcdw44_2?entry=ttu'
       className="relative mx-auto w-96 p-4 transform hover:translate-x-1 hover:-translate-y-1 transition duration-300 bg-slate-900 rounded-lg m-3 hover:shadow-[-6px_6px_2px_black]"
     >
       <div className="flex items-center mb-2">
-        <img width={60} className="rounded-full mr-2" src={userProfile} alt="User Profile" loading='lazy' />
+        <FaUser className='mr-2 bg-slate-300 rounded-full h-16 w-16 text-black p-1 pt-4' />
         <div className=''>
           <span className="block font-semibold text-lg mb-1">{username}</span>
           <span className="absolute top-4 right-4 text-sm text-slate-300">{formattedTime}</span>
@@ -70,8 +70,8 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
       </div>
       <p className="text-sm text-slate-200">{feedback}</p>
     </Link>
-  );
-};
+  )
+}
 
 const reviews = [
   {
@@ -116,7 +116,7 @@ const reviews = [
     publishedTime: "2024-02-01T08:00:00Z",
     feedback: "Travail soigné."
   },
-];
+]
 
 const Reviews = () => {
   return (
@@ -128,7 +128,7 @@ const Reviews = () => {
       />
       <section className="max-w-5xl mx-auto flex flex-wrap px-10 mt-14">
         {reviews
-          .sort(() => 0.5 - Math.random())
+          .toSorted(() => 0.5 - Math.random())
           .splice(0, 3)
           .map((review, i) => (
             <CustomerReview
@@ -143,7 +143,7 @@ const Reviews = () => {
         }
       </section>
     </div>
-  );
-};
+  )
+}
 
-export default Reviews;
+export default Reviews

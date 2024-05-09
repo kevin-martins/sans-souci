@@ -104,7 +104,7 @@ const MobileNav = ({ setIsOpen, pathname }) => {
                   </div>
                   <div className="col-span-12 grid grid-cols-2 gap-3 bg-white p-6 lg:col-span-8 lg:grid-cols-3">
                     {realisationSection.routes.map(route => (
-                      <section className='space-y-3 flex flex-col'>
+                      <section key={route.title} className='space-y-3 flex flex-col'>
                         <h3 className="font-semibold">{route.title}</h3>
                           {route.links.map(link => (
                             <Link
@@ -156,7 +156,7 @@ const RealisationCard = () => (
       </div>
       <div className="col-span-12 grid grid-cols-2 gap-3 bg-white p-6 lg:col-span-8 lg:grid-cols-3">
         {realisationSection.routes.map(route => (
-          <section className='space-y-3'>
+          <section key={route.title} className='space-y-3'>
             <h3 className="font-semibold">{route.title}</h3>
               {route.links.map(link => (
                 <Link
@@ -197,7 +197,7 @@ const NavBarElement = ({ navTitle, navLink, pathname, JsxCard = null }) => {
         {navTitle}
         <motion.span
           variants={underlineVariants}
-          animate={onHover ? 'open' : 'close'}
+          animate={(onHover || pathname === navLink) ? 'open' : 'close'}
           className="absolute -bottom-2 -left-2 -right-2 h-px origin-left scale-x-0 rounded-full bg-indigo-300 transition-transform duration-300 ease-out"
         />
       </Link>
@@ -214,6 +214,7 @@ const NavBar = () => {
   const [scrollPosition, setScrollPosition] = useState(0)
   const [isOpen, setIsOpen] = useState(false)
   const { pathname } = useLocation()
+  console.log(pathname)
 
   const handleScroll = () => {
     const position = window.scrollY

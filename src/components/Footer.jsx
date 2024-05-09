@@ -5,7 +5,6 @@ const VerticalLine = () => <hr className="w-[.5px] h-full bg-slate-400" />
 const HorizontalLine = () => <hr className="h-[.5px] bg-slate-500 dark:bg-white/30 mt-20 shadow-[0px_0px_12px_white]" />
 
 const Footer = () => {
-  const currentYear = new Date().getFullYear()
   return (
     <footer className="pt-28 pb-20 mx-auto text-center">
       <div className='flex lg:flex-row max-w-2xl flex-col gap-1 mx-auto'>

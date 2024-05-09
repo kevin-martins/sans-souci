@@ -22,9 +22,9 @@ export const realisationSection = {
     {
       title: "Fermetures",
       links: [
+        { to: "/fenetres", text: "Fenêtres & Velux" },
         { to: "/portes-entrees", text: "Portes d'Entrée" },
         { to: "/verandas", text: "Vérandas" },
-        { to: "/fenetres", text: "Fenêtres" },
         { to: "/pergolas", text: "Pergolas" },
       ]
     }

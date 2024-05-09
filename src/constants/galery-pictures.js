@@ -21,7 +21,19 @@ const galeryImages = [
     name: "fenêtre",
     images: [
       {
+        filename: "velux_1",
+        alt: "Image d'une fenêtre"
+      },
+      {
         filename: "fenetre_1",
+        alt: "Image d'une fenêtre"
+      },
+      {
+        filename: "velux_2",
+        alt: "Image d'une fenêtre"
+      },
+      {
+        filename: "velux_3",
         alt: "Image d'une fenêtre"
       },
       {
@@ -38,26 +50,6 @@ const galeryImages = [
       },
       {
         filename: "fenetre_5",
-        alt: "Image d'une fenêtre"
-      },
-      {
-        filename: "fenetre_6",
-        alt: "Image d'une fenêtre"
-      },
-      {
-        filename: "fenetre_7",
-        alt: "Image d'une fenêtre"
-      },
-      {
-        filename: "fenetre_8",
-        alt: "Image d'une fenêtre"
-      },
-      {
-        filename: "fenetre_9",
-        alt: "Image d'une fenêtre"
-      },
-      {
-        filename: "fenetre_10",
         alt: "Image d'une fenêtre"
       }
     ],

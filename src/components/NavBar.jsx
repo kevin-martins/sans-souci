@@ -235,7 +235,7 @@ const NavBar = () => {
 
   return (
     <motion.nav
-      className={`fixed top-0 z-50 w-full px-6 text-white transition-all duration-300 ease-out lg:px-12
+      className={`fixed top-0 z-40 w-full px-6 text-white transition-all duration-300 ease-out lg:px-12
         ${scrollPosition > 100 ? 'bg-neutral-950 py-3 shadow-xl' : 'bg-neutral-950/0 py-6 shadow-non'}
       `}
     >

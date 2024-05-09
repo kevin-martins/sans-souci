@@ -1,13 +1,9 @@
 import React from 'react'
-import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import { BrowserRouter } from 'react-router-dom'
 import NavBar from './components/NavBar'
-import Home from './pages/Home'
-import Error404 from './pages/Error404'
 import { HelmetProvider } from 'react-helmet-async'
-import { motion, useScroll, useSpring } from 'framer-motion'
-import SecondaryPage from './components/SecondaryPage'
-import secondaryPageData from './constants/secondary-pages'
-import PictureGallery from './pages/PictureGallery'
+import { useScroll, useSpring, motion } from 'framer-motion'
+import Router from './Router'
 
 export const App = () => {
   const { scrollYProgress } = useScroll()
@@ -24,16 +20,9 @@ export const App = () => {
         <main className='text-slate-100 bg-slate-800'>
           <div className='min-h-screen'>
             <div className='container overflow-x-hidden mx-auto'>
-              <div className="fixed right-0 top-px w-1 h-screen bg-slate-700 origin-top" />
-              <motion.div className="fixed right-0 top-px w-1 h-screen bg-slate-200 origin-top" style={{ scaleY }} />
-              <Routes>
-                <Route path="/" element={<Home />} />
-                <Route path="realisations" element={<PictureGallery />} />
-                {secondaryPageData.map((route) => (
-                  <Route key={route.name} path={`/${route.name}`} element={<SecondaryPage {...route.data} />} />
-                ))}
-                <Route path="*" element={<Error404 />} />
-              </Routes>
+              <div className="fixed z-50 right-0 top-px w-1 h-screen bg-slate-600 origin-top" />
+              <motion.div className="fixed z-50 right-0 top-px w-1 h-screen bg-slate-200 origin-top" style={{ scaleY }} />
+              <Router />
             </div>
           </div>
         </main>

@@ -1,7 +1,7 @@
-import { Helmet } from 'react-helmet-async';
-import TextSection from './TextSection';
-import ImageSlider from './ImageSlider';
-import Footer from '../components/Footer';
+import { Helmet } from 'react-helmet-async'
+import Footer from '../components/Footer'
+import SwipeCarousel from './SwipeCarousel'
+import { motion } from 'framer-motion'
 
 const SecondaryPage = (data) => {
   window.scrollTo(0, 0);
@@ -13,14 +13,19 @@ const SecondaryPage = (data) => {
         <meta name="keywords" content={data.helmet.keywords} />
       </Helmet>
       <div className='mt-36 mb-10'>
-        <TextSection
+        <motion.h2
+          className='text-xl text-white sm:text-3xl md:text-5xl w-max mx-auto skew-x-12'
+          aria-label={data.title}
+        >
+          {data.title}
+        </motion.h2>
+        <hr className='border-b-px border-indigo-600 w-24 md:w-32 mt-3 m-auto mb-14' aria-label="Divider" />
+        <SwipeCarousel images={data.images.map(el => el.filename)} />
+        {/* <TextSection
           id={data.textSection.id}
           title={data.textSection.title}
           text={data.textSection.text}
-        />
-        <div className="bg-white h-[600px] max-w-6xl mx-auto overflow-hidden">
-          <ImageSlider images={data.images.map(el => el.filename)} alts={data.images.map(el => el.alt)} />
-        </div>
+        /> */}
       </div>
       <Footer />
     </>

@@ -31,7 +31,7 @@ const Footer = () => {
       </div>
       <div className="max-w-7xl mx-auto">
         <HorizontalLine />
-        <div className="mt-4 text-lg">Fermetures Sans-souci &copy {currentYear}</div>
+        <div className="mt-4 text-lg">Fermetures Sans-souci &copy; {currentYear}</div>
         <div className='text-slate-300 text-xs '>Tout droit réservé</div>
       </div>
     </footer>

@@ -26,6 +26,7 @@ const Images = ({ images, imgIndex }) => {
             translateX: `-${imgIndex * 100}%`,
             scale: imgIndex === i ? 0.95 : 0.85,
           }}
+          loading="lazy"
           transition={springTransition}
           className="pointer-events-none aspect-video w-full h-[80vh] shrink-0 rounded-xl bg-neutral-800 object-cover"
         />
@@ -52,7 +53,6 @@ const SwipeCarousel = ({ images }) => {
   const { pathname } = useLocation()
   const [imgIndex, setImgIndex] = useState(0)
   const dragX = useMotionValue(0)
-  console.log(images)
 
   useEffect(() => {
     setImgIndex(0)
@@ -73,7 +73,7 @@ const SwipeCarousel = ({ images }) => {
     }, AUTO_DELAY)
 
     return () => clearInterval(intervalRef)
-  }, [pathname, images.length])
+  }, [pathname, images, dragX])
 
   const onDragEnd = () => {
     const x = dragX.get()

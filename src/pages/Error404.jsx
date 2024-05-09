@@ -4,10 +4,10 @@ import { Link } from 'react-router-dom'
 const Error404 = () => {
   return (
     <div className='grid place-content-center h-screen'>
-      <div className=''>
-        <h1 className='text-5xl text-white'>
+      <div>
+        <h2 className='text-5xl text-white'>
           Erreur 404
-        </h1>
+        </h2>
         <p className='text-slate-300 text-lg'>Fermetures Sans-souci n'exerce pas dans cette catégorie</p>
         <Link
           to='/'

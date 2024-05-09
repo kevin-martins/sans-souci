@@ -22,7 +22,7 @@ const PictureGallery = () => {
   return (
     <>
       <Helmet>
-        <title>Fermeture Sans Souci - Votre professionnel de la fermeture en Essonnes</title>
+        <title>Fermetures Sans-souci - Votre professionnel de la fermeture en Essonnes</title>
         <meta name="description" content="Voici nos réalisations ! Faites le choix de vos prochains travaux parmis notre grande gamme de partenaires." />
       </Helmet>
       <div className='pt-20 mx-auto max-w-fit'>

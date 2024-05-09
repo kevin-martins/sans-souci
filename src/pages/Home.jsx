@@ -57,7 +57,7 @@ const Home = () => {
   return (
     <>
       <Helmet>
-        <title>Fermeture Sans Souci - Votre professionnel de la fermeture en Essonnes</title>
+        <title>Fermetures Sans-souci - Votre professionnel de la fermeture en Essonnes</title>
         <meta name="description" content="Devis gratuit 100% gratuit ! Installation et paramétrage d'alarmes et de systèmes domotiques. Remplacement de vitres et vitrines. Pose, réglage et réparation de store et volet roulant. Intervention en urgence 24/24." />
       </Helmet>
       <div className="grid xl:grid-cols-2 place-content-center max-w-[1024px] mx-auto h-screen lg:px-4 lg:py-20 px-2">
@@ -67,7 +67,7 @@ const Home = () => {
           className='absolute top-0 left-0 w-full h-full object-cover'
         />
         <section className='sm:mt-auto mx-auto sm:mb-14 xl:m-auto z-10'>
-          <h1 className='sm:text-3xl text-5xl scale-y-125 font-[Garamond]'>Fermeture Sans Souci,</h1>
+          <h1 className='sm:text-3xl text-5xl scale-y-125'>Fermetures Sans-souci,</h1>
           <h2 className='sm:text-xl text-sm'>Votre professionnel de la fermeture en Essonnes</h2>
           <motion.ul
             variants={wrapperVariants}
@@ -84,7 +84,7 @@ const Home = () => {
       </div>
       <TextSection
         id='company'
-        title="Fermeture Sans-Souci"
+        title="Fermetures Sans-souci"
         text={`Votre spécialiste de la fermeture en Essonne ! 
           Confiez-nous votre projet et profitez de nos ${getDiffYear(1998)} années d'expériences 
           pour assurer l'accomplissement de votre projet.

@@ -4,7 +4,7 @@ const contacts = {
     value: '01 60 88 94 94'
   },
   mail: {
-    to: 'mailto:kev.martinsvieira@gmail.com',
+    to: 'mailto:fermetures.sans.souci@gmail.com',
     value: 'fermetures.sans.souci@gmail.com'
   },
   location: {

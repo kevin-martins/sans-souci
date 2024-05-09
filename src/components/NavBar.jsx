@@ -56,7 +56,7 @@ const MobileNav = ({ setIsOpen, pathname }) => {
     >
       <div className="flex items-center justify-between p-6">
         <div className="flex items-center gap-2">
-          <span className="sm:text-2xl font-bold">Fermeture Sans-Souci</span>
+          <span className="sm:text-2xl font-bold">Fermetures Sans-souci</span>
         </div>
         <button onClick={() => setIsOpen(false)}>
           <svg stroke="currentColor" fill="none" strokeWidth="2" viewBox="0 0 24 24" strokeLinecap="round" strokeLinejoin="round" className="text-3xl text-white duration-300 hover:text-red-600 hover:rotate-90" height="1em" width="1em" xmlns="http://www.w3.org/2000/svg">
@@ -244,7 +244,7 @@ const NavBar = () => {
             to='/'
             className="sm:text-2xl text-lg font-bold text-white"
           >
-            Fermeture Sans-Souci
+            Fermetures Sans-souci
           </Link>
         </div>
         <div className="hidden gap-6 lg:flex">

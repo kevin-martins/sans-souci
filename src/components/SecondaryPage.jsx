@@ -8,7 +8,7 @@ const SecondaryPage = (data) => {
   return (
     <>
       <Helmet>
-        <title>Fermeture Sans Souci - {data.helmet.title}</title>
+        <title>Fermetures Sans-souci - {data.helmet.title}</title>
         <meta name="description" content={data.helmet.description} />
         <meta name="keywords" content={data.helmet.keywords} />
       </Helmet>
@@ -21,6 +21,7 @@ const SecondaryPage = (data) => {
         </motion.h2>
         <hr className='border-b-px border-indigo-600 w-24 md:w-32 mt-3 m-auto mb-14' aria-label="Divider" />
         <SwipeCarousel images={data.images.map(el => el.filename)} />
+        <p>{data.description}</p>
         {/* <TextSection
           id={data.textSection.id}
           title={data.textSection.title}

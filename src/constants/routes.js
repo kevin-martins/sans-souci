@@ -3,7 +3,7 @@ export const realisationSection = {
   subtitle: "Découvrez par vous même le resultat d'un travail bien fait",
   routes: [
     {
-      title: "Maison connectés",
+      title: "Maison connectée",
       links: [
         { to: "/domotiques", text: "Solutions Domotique" },
         { to: "/telecommandes", text: "Telecommandes" },

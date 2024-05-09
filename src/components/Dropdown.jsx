@@ -4,12 +4,12 @@ import {
   FiTrash,
   FiShare,
   FiPlusSquare,
-} from "react-icons/fi";
-import { motion } from "framer-motion";
-import React, { useState } from "react";
+} from "react-icons/fi"
+import { motion } from "framer-motion"
+import React, { useState } from "react"
 
 const Dropdown = () => {
-  const [open, setOpen] = useState(false);
+  const [open, setOpen] = useState(false)
 
   return (
     <motion.div animate={open ? "open" : "closed"} className="relative">
@@ -36,8 +36,8 @@ const Dropdown = () => {
         <Option setOpen={setOpen} Icon={FiTrash} text="Remove" />
       </motion.ul>
     </motion.div>
-  );
-};
+  )
+}
 
 const Option = ({ text, Icon, setOpen }) => {
   return (
@@ -97,10 +97,10 @@ const Option = ({ text, Icon, setOpen }) => {
     //   </motion.span>
     //   <span>{text}</span>
     // </motion.li>
-  );
-};
+  )
+}
 
-export default Dropdown;
+export default Dropdown
 
 const wrapperVariants = {
   open: {
@@ -117,9 +117,9 @@ const wrapperVariants = {
       staggerChildren: 0.1,
     },
   },
-};
+}
 
 const iconVariants = {
   open: { rotate: 180 },
   closed: { rotate: 0 },
-};
+}

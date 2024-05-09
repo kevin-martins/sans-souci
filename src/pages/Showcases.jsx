@@ -1,11 +1,11 @@
-import React from 'react';
+import React from 'react'
 
 const Showcases = () => {
   return (
     <div>
       
     </div>
-  );
-};
+  )
+}
 
-export default Showcases;
+export default Showcases

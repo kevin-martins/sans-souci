@@ -3,14 +3,6 @@ import { motion, useMotionValue } from "framer-motion"
 import { imagePath } from "../helpers/helpers"
 import { useLocation } from "react-router-dom"
 
-const imgs = [
-  "volet_1",
-  "volet_1",
-  "volet_1",
-  "volet_1",
-  "volet_1"
-]
-
 const ONE_SECOND = 1000
 const AUTO_DELAY = ONE_SECOND * 10
 const DRAG_BUFFER = 10
@@ -76,12 +68,12 @@ const SwipeCarousel = ({ images }) => {
             return 0
           }
           return pv + 1
-        });
+        })
       }
     }, AUTO_DELAY)
 
     return () => clearInterval(intervalRef)
-  }, [pathname])
+  }, [pathname, images.length])
 
   const onDragEnd = () => {
     const x = dragX.get()

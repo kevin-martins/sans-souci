@@ -1,8 +1,8 @@
-import React, { useRef } from 'react';
-import { motion, useScroll, useTransform } from 'framer-motion';
-import businessFields from '../constants/business-fields';
-import { imagePath } from '../helpers/helpers';
-import { Link } from 'react-router-dom';
+import React, { useRef } from 'react'
+import { motion, useScroll, useTransform } from 'framer-motion'
+import businessFields from '../constants/business-fields'
+import { imagePath } from '../helpers/helpers'
+import { Link } from 'react-router-dom'
 
 const ImageContent = ({ filename, imageAlt, i }) => (
   <div className='relative lg:w-1/2 px-2 lg:p-0'>
@@ -17,18 +17,18 @@ const ImageContent = ({ filename, imageAlt, i }) => (
       loading='lazy'
     />
   </div>
-);
+)
 
 const ContentElement = ({ field, i }) => {
-  const wrapperRef = useRef(null);
+  const wrapperRef = useRef(null)
   const { scrollYProgress } = useScroll({
     target: wrapperRef,
     offset: ['start end', 'center center'],
     once: true
-  });
-  const fromRight = useTransform(scrollYProgress, [0, .8], ['-50%', '0%']);
-  const fromLeft = useTransform(scrollYProgress, [0, .8], ['50%', '0%']);
-  const isOdd = i % 2 !== 0;
+  })
+  const fromRight = useTransform(scrollYProgress, [0, .8], ['-50%', '0%'])
+  const fromLeft = useTransform(scrollYProgress, [0, .8], ['50%', '0%'])
+  const isOdd = i % 2 !== 0
 
   return (
     <motion.div
@@ -63,7 +63,7 @@ const ContentElement = ({ field, i }) => {
                 before:scale-[2.5]
                 before:rounded-[100%] before:bg-slate-600
                 before:transition-transform before:duration-1000
-                before:content-[&quot;&quot;]
+                before:content-[&quot&quot]
                 hover:scale-105 hover:border-slate-600 hover:text-white
                 hover:before:translate-y-[0%]
                 active:scale-100"
@@ -80,7 +80,7 @@ const ContentElement = ({ field, i }) => {
                 before:scale-[2.5]
                 before:rounded-[100%] before:bg-slate-600
                 before:transition-transform before:duration-1000
-                before:content-[&quot;&quot;]
+                before:content-[&quot&quot]
                 hover:scale-105 hover:border-slate-300 hover:text-slate-100
                 hover:before:translate-y-[-200%] hover:before:translate-x-[${isOdd ? '' : '-' }200%]
                 active:scale-100`}
@@ -92,8 +92,8 @@ const ContentElement = ({ field, i }) => {
       </div>
       {!isOdd && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
     </motion.div >
-  );
-};
+  )
+}
 
 const ScrollContent = () => {
   return (
@@ -104,7 +104,7 @@ const ScrollContent = () => {
         <ContentElement key={i} field={field} i={i} />
       ))}
     </motion.section>
-  );
-};
+  )
+}
 
-export default ScrollContent;
+export default ScrollContent

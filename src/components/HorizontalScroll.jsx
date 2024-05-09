@@ -1,13 +1,13 @@
-import { motion, useTransform, useScroll } from "framer-motion";
-import { useRef } from "react";
+import { motion, useTransform, useScroll } from "framer-motion"
+import { useRef } from "react"
 
 const HorizontalScroll = () => {
-  const targetRef = useRef(null);
+  const targetRef = useRef(null)
   const { scrollYProgress } = useScroll({
     target: targetRef,
-  });
+  })
 
-  const x = useTransform(scrollYProgress, [0, 1], ["1%", "-95%"]);
+  const x = useTransform(scrollYProgress, [0, 1], ["1%", "-95%"])
 
   return (
     <section ref={targetRef} className="relative h-[300vh]">
@@ -19,8 +19,8 @@ const HorizontalScroll = () => {
         </motion.div>
       </div>
     </section>
-  );
-};
+  )
+}
 
 const Card = ({ card }) => {
   return (
@@ -57,10 +57,10 @@ const Card = ({ card }) => {
     //     </p>
     //   </div>
     // </div>
-  );
-};
+  )
+}
 
-export default HorizontalScroll;
+export default HorizontalScroll
 
 const cards = [
   {
@@ -98,4 +98,4 @@ const cards = [
     title: "Title 7",
     id: 7,
   },
-];
+]

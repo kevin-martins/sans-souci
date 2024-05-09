@@ -30,10 +30,10 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
         const weeks = Math.floor(difference / 7)
         return weeks === 1 ? 'Il y a une semaine' : `il y a ${weeks} semaines`
       case difference < 365:
-        const months = Math.floor(difference / 30);
+        const months = Math.floor(difference / 30)
         return months === 1 ? 'Il y a 1 mois' : `Il y a ${months} mois`
       default:
-        const years = Math.floor(difference / 365);
+        const years = Math.floor(difference / 365)
         return years === 1 ? 'Il y a 1 an' : `Il y a ${years} ans`
     }
   }
@@ -49,8 +49,8 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
         stars.push(<Star key={i} fill={rest} />)
       } else {
         stars.push(<Star key={i} fill={0} />)
-      };
-    };
+      }
+    }
     return stars
   }
 

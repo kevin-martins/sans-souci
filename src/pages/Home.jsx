@@ -1,16 +1,16 @@
-import React from 'react';
-import MovingCard from '../components/MovingCard';
-import Footer from '../components/Footer';
-import ScrollContent from '../components/ScrollContent';
-import Partners from '../components/Partners';
-import TextSection from '../components/TextSection';
-import Reviews from '../components/Reviews';
-import { RiCheckLine } from 'react-icons/ri';
-import { Helmet } from 'react-helmet-async';
-import FAQs from '../components/FAQs';
-import { motion } from 'framer-motion';
-import { getDiffYear, imagePath } from '../helpers/helpers';
-import contacts from '../constants/contacts';
+import React from 'react'
+import MovingCard from '../components/MovingCard'
+import Footer from '../components/Footer'
+import ScrollContent from '../components/ScrollContent'
+import Partners from '../components/Partners'
+import TextSection from '../components/TextSection'
+import Reviews from '../components/Reviews'
+import { RiCheckLine } from 'react-icons/ri'
+import { Helmet } from 'react-helmet-async'
+import FAQs from '../components/FAQs'
+import { motion } from 'framer-motion'
+import { getDiffYear, imagePath } from '../helpers/helpers'
+import contacts from '../constants/contacts'
 
 const data = [
   {
@@ -28,12 +28,12 @@ const data = [
   {
     text: "Intervention en urgence !",
   }
-];
+]
 
 const infoVariants = {
   hidden: { y: -30, opacity: 0 },
   show: { y: 0, opacity: 1 }
-};
+}
 
 const Elements = (d) => {
   return (
@@ -44,14 +44,14 @@ const Elements = (d) => {
       <RiCheckLine fill='green' className='my-auto' size={20} />
       <p>{d.text}</p>
     </motion.li>
-  );
-};
+  )
+}
 
 const wrapperVariants = {
   show: {
     transition: { staggerChildren: 0.25 }
   }
-};
+}
 
 const Home = () => {
   return (
@@ -62,7 +62,7 @@ const Home = () => {
       </Helmet>
       <div className="grid xl:grid-cols-2 place-content-center max-w-[1024px] mx-auto h-screen lg:px-4 lg:py-20 px-2">
         <img
-          src={imagePath('unnamed')}
+          src={imagePath('bg','assets', 'avif')}
           alt=''
           className='absolute top-0 left-0 w-full h-full object-cover'
         />
@@ -106,7 +106,7 @@ const Home = () => {
       <a href={contacts.tel.to} className='text-2xl block px-5 py-2 bg-black rounded-lg w-fit mx-auto'>Appeler</a>
       <Footer />
     </>
-  );
-};
+  )
+}
 
-export default Home;
+export default Home

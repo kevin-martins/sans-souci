@@ -15,7 +15,7 @@ const Button = ({ text, onClick }) => {
       </div>
       <span className="pointer-events-none absolute -inset-4 z-0 transform-gpu rounded-2xl bg-gradient-to-br from-indigo-500 to-fuchsia-500 opacity-30 blur-xl transition-all duration-300 group-hover:opacity-90 group-active:opacity-50"></span>
     </button>
-  );
-};
+  )
+}
 
-export default Button;
+export default Button

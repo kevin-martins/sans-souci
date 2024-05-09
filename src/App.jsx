@@ -1,21 +1,21 @@
-import React from 'react';
-import { BrowserRouter, Route, Routes } from 'react-router-dom';
-import NavBar from './components/NavBar';
-import Home from './pages/Home';
-import Error404 from './pages/Error404';
-import { HelmetProvider } from 'react-helmet-async';
-import { motion, useScroll, useSpring } from 'framer-motion';
-import SecondaryPage from './components/SecondaryPage';
-import secondaryPageData from './constants/secondary-pages';
-import PictureGallery from './pages/PictureGallery';
+import React from 'react'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
+import NavBar from './components/NavBar'
+import Home from './pages/Home'
+import Error404 from './pages/Error404'
+import { HelmetProvider } from 'react-helmet-async'
+import { motion, useScroll, useSpring } from 'framer-motion'
+import SecondaryPage from './components/SecondaryPage'
+import secondaryPageData from './constants/secondary-pages'
+import PictureGallery from './pages/PictureGallery'
 
 export const App = () => {
-  const { scrollYProgress } = useScroll();
+  const { scrollYProgress } = useScroll()
   const scaleY = useSpring(scrollYProgress, {
     stiffness: 100,
     damping: 30,
     restDelta: 0.001
-  });
+  })
 
   return (
     <HelmetProvider>
@@ -39,7 +39,7 @@ export const App = () => {
         </main>
       </BrowserRouter>
     </HelmetProvider>
-  );
-};
+  )
+}
 
-export default App;
+export default App

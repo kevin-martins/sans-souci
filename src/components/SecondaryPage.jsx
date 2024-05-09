@@ -4,7 +4,7 @@ import SwipeCarousel from './SwipeCarousel'
 import { motion } from 'framer-motion'
 
 const SecondaryPage = (data) => {
-  window.scrollTo(0, 0);
+  window.scrollTo(0, 0)
   return (
     <>
       <Helmet>
@@ -29,7 +29,7 @@ const SecondaryPage = (data) => {
       </div>
       <Footer />
     </>
-  );
-};
+  )
+}
 
-export default SecondaryPage;
+export default SecondaryPage

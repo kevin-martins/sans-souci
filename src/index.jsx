@@ -1,13 +1,13 @@
-import React, { Suspense } from 'react';
-import { createRoot } from 'react-dom/client';
-import { Provider } from 'react-redux';
-import { store } from './app/store';
-import App from './App';
+import React, { Suspense } from 'react'
+import { createRoot } from 'react-dom/client'
+import { Provider } from 'react-redux'
+import { store } from './app/store'
+import App from './App'
 import Loading from './components/Loading'
-import './styles/index.css';
+import './styles/index.css'
 
-const container = document.getElementById('root');
-const root = createRoot(container);
+const container = document.getElementById('root')
+const root = createRoot(container)
 
 root.render(
   <React.StrictMode>
@@ -17,4 +17,4 @@ root.render(
       </Suspense>
     </Provider>
   </React.StrictMode>
-);
+)

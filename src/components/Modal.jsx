@@ -1,5 +1,5 @@
-import React from "react";
-import { AnimatePresence, motion } from "framer-motion";
+import React from "react"
+import { AnimatePresence, motion } from "framer-motion"
 
 export const Modal = ({ isOpen, setIsOpen }) => {
   return (
@@ -48,7 +48,7 @@ export const Modal = ({ isOpen, setIsOpen }) => {
         </motion.div>
       )}
     </AnimatePresence>
-  );
-};
+  )
+}
 
-export default Modal;
+export default Modal

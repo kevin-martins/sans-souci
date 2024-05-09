@@ -1,8 +1,8 @@
-import React from 'react';
-import galeryImages from '../constants/galery-pictures';
-import { motion } from 'framer-motion';
-import { Helmet } from 'react-helmet-async';
-import { imagePath } from '../helpers/helpers';
+import React from 'react'
+import galeryImages from '../constants/galery-pictures'
+import { motion } from 'framer-motion'
+import { Helmet } from 'react-helmet-async'
+import { imagePath } from '../helpers/helpers'
 
 const wrapperVariants = {
   hidden: { opacity: 0 },
@@ -10,15 +10,15 @@ const wrapperVariants = {
     opacity: 1,
     transition: { staggerChildren: 0.15 }
   }
-};
+}
 
 const imageVariants = {
   hidden: { opacity: 0 },
   show: { opacity: 1 }
-};
+}
 
 const PictureGallery = () => {
-  window.scrollTo({ top: 0 });
+  window.scrollTo({ top: 0 })
   return (
     <>
       <Helmet>
@@ -55,7 +55,7 @@ const PictureGallery = () => {
         ))}
       </div>
     </>
-  );
-};
+  )
+}
 
-export default PictureGallery;
+export default PictureGallery

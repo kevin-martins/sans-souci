@@ -1,6 +1,6 @@
-import React from 'react';
-import SecondaryPage from '../components/SecondaryPage';
-import galeryImages, { ImageType } from '../constants/galery-pictures';
+import React from 'react'
+import SecondaryPage from '../components/SecondaryPage'
+import galeryImages, { ImageType } from '../constants/galery-pictures'
 
 const Domotics = () => {
   return (
@@ -18,7 +18,7 @@ const Domotics = () => {
         data: galeryImages.find(element => element.type === ImageType.FENETRE).images
       }}
     />
-  );
-};
+  )
+}
 
-export default Domotics;
+export default Domotics

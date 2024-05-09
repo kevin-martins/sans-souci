@@ -5,7 +5,7 @@ const ContactPage = () => {
     <div>
       Contact
     </div>
-  );
-};
+  )
+}
 
-export default ContactPage;
+export default ContactPage

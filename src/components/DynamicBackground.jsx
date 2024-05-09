@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { motion } from 'framer-motion';
+import React, { useState } from 'react'
+import { motion } from 'framer-motion'
 
 const infoVariants = {
   hidden: { x: 0, transition: { duration: 2 } },
@@ -7,7 +7,7 @@ const infoVariants = {
 }
 
 const DynamicBackground = () => {
-  const [isHover, setIsHover] = useState(false);
+  const [isHover, setIsHover] = useState(false)
 
   return (
     <div>
@@ -33,7 +33,7 @@ const DynamicBackground = () => {
       {/* <button className='bg-black border-4 border-red-500 ' onClick={handleChangeColor}>Change Background Color</button> */}
       
     </div>
-  );
+  )
 }
 
-export default DynamicBackground;
+export default DynamicBackground

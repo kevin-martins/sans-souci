@@ -1,7 +1,7 @@
-import React from 'react';
-import partners from '../constants/partners';
-import { imagePath } from '../helpers/helpers';
-import { motion } from 'framer-motion';
+import React from 'react'
+import partners from '../constants/partners'
+import { imagePath } from '../helpers/helpers'
+import { motion } from 'framer-motion'
 
 const SkillSlider = ({ direction, duration, children }) => {
   return (
@@ -51,4 +51,4 @@ const Partners = () => {
   )
 }
 
-export default Partners;
+export default Partners

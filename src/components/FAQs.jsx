@@ -1,6 +1,6 @@
-import React, { useState } from 'react';
-import { AnimatePresence, motion } from 'framer-motion';
-import faqQuestions from '../constants/faq-questions';
+import React, { useState } from 'react'
+import { AnimatePresence, motion } from 'framer-motion'
+import faqQuestions from '../constants/faq-questions'
 
 const arrowVariants = {
   open: {
@@ -9,13 +9,13 @@ const arrowVariants = {
   close: {
     rotate: 0,
   }
-};
+}
 
 const QuestionAnswer = ({ question, answer }) => {
-  const [isClicked, setIsClicked] = useState(false);
+  const [isClicked, setIsClicked] = useState(false)
   const handleClick = () => {
-    setIsClicked(prev => !prev);
-  };
+    setIsClicked(prev => !prev)
+  }
   return (
     <div className="border-b-[1px] border-b-slate-300">
       <button
@@ -49,8 +49,8 @@ const QuestionAnswer = ({ question, answer }) => {
         }
       </AnimatePresence>
     </div>
-  );
-};
+  )
+}
 
 const FAQs = () => {
   return (
@@ -66,7 +66,7 @@ const FAQs = () => {
         </div>
       </div>
     </div>
-  );
-};
+  )
+}
 
-export default FAQs;
+export default FAQs

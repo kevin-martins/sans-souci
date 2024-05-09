@@ -1,9 +1,9 @@
-import React, { useEffect, useState } from 'react';
-import { Link, useLocation } from 'react-router-dom';
-import { LuPhoneCall } from "react-icons/lu";
-import contacts from '../constants/contacts';
-import { AnimatePresence, motion } from 'framer-motion';
-import { realisationSection } from '../constants/routes';
+import React, { useEffect, useState } from 'react'
+import { Link, useLocation } from 'react-router-dom'
+import { LuPhoneCall } from "react-icons/lu"
+import contacts from '../constants/contacts'
+import { AnimatePresence, motion } from 'framer-motion'
+import { realisationSection } from '../constants/routes'
 
 const underlineVariants = {
   open: {
@@ -12,7 +12,7 @@ const underlineVariants = {
   close: {
     transform: 'scaleX(0)'
   }
-};
+}
 
 const cardVariants = {
   open: {
@@ -23,13 +23,13 @@ const cardVariants = {
     opacity: 0,
     transform: 'translateY(15px) translateX(-50%)',
   }
-};
+}
 
 const mobileVariants = {
   close: {
     x: 1000
   }
-};
+}
 
 const arrowVariants = {
   open: {
@@ -38,13 +38,13 @@ const arrowVariants = {
   close: {
     rotate: 0,
   }
-};
+}
 
 const MobileNav = ({ setIsOpen, pathname }) => {
-  const [isClicked, setIsClicked] = useState(false);
+  const [isClicked, setIsClicked] = useState(false)
   const handleClick = () => {
-    setIsClicked(prev => !prev);
-  };
+    setIsClicked(prev => !prev)
+  }
 
   return (
     <motion.nav
@@ -134,8 +134,8 @@ const MobileNav = ({ setIsOpen, pathname }) => {
         </div>
       </div>
     </motion.nav>
-  );
-};
+  )
+}
 
 const RealisationCard = () => (
   <motion.div
@@ -174,18 +174,18 @@ const RealisationCard = () => (
       </div>
     </div>
   </motion.div>
-);
+)
 
 const NavBarElement = ({ navTitle, navLink, pathname, JsxCard = null }) => {
-  const [onHover, setOnHover] = useState(false);
+  const [onHover, setOnHover] = useState(false)
 
   const handleHover = () => {
-    setOnHover(true);
-  };
+    setOnHover(true)
+  }
 
   const handleLeave = () => {
-    setOnHover(false);
-  };
+    setOnHover(false)
+  }
 
   return (
     <motion.div
@@ -207,30 +207,30 @@ const NavBarElement = ({ navTitle, navLink, pathname, JsxCard = null }) => {
         </AnimatePresence>
       }
     </motion.div>
-  );
-};
+  )
+}
 
 const NavBar = () => {
-  const [scrollPosition, setScrollPosition] = useState(0);
-  const [isOpen, setIsOpen] = useState(false);
-  const { pathname } = useLocation();
+  const [scrollPosition, setScrollPosition] = useState(0)
+  const [isOpen, setIsOpen] = useState(false)
+  const { pathname } = useLocation()
 
   const handleScroll = () => {
-    const position = window.scrollY;
-    setScrollPosition(position);
-  };
+    const position = window.scrollY
+    setScrollPosition(position)
+  }
 
   const handleMobileNav = () => {
-    setIsOpen(prev => !prev);
-  };
+    setIsOpen(prev => !prev)
+  }
 
   useEffect(() => {
-    window.addEventListener('scroll', handleScroll, { passive: true });
+    window.addEventListener('scroll', handleScroll, { passive: true })
 
     return () => {
-      window.removeEventListener('scroll', handleScroll);
-    };
-  }, []);
+      window.removeEventListener('scroll', handleScroll)
+    }
+  }, [])
 
   return (
     <motion.nav
@@ -277,7 +277,7 @@ const NavBar = () => {
         </div>
       </div>
     </motion.nav>
-  );
-};
+  )
+}
 
-export default NavBar;
+export default NavBar

@@ -1,5 +1,5 @@
-import React from 'react';
-import { Link } from 'react-router-dom';
+import React from 'react'
+import { Link } from 'react-router-dom'
 
 const Error404 = () => {
   return (
@@ -18,7 +18,7 @@ const Error404 = () => {
             before:scale-[2] before:scale-y-[2.5]
             before:rounded-[100%] before:bg-indigo-600
             before:transition-transform before:duration-1000
-            before:content-[&quot;&quot;]
+            before:content-[&quot&quot]
             hover:scale-105 hover:border-indigo-600 hover:before:text-black
             hover:before:translate-y-[0%]
             active:scale-100"
@@ -27,7 +27,7 @@ const Error404 = () => {
         </Link>
       </div>
     </div>
-  );
-};
+  )
+}
 
-export default Error404;
+export default Error404

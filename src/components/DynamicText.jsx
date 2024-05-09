@@ -1,5 +1,5 @@
-import React from 'react';
-import { motion } from 'framer-motion';
+import React from 'react'
+import { motion } from 'framer-motion'
 
 const DynamicText = () => {
   return (
@@ -25,7 +25,7 @@ const DynamicText = () => {
   )
 }
 
-export default DynamicText;
+export default DynamicText
 
 const wrapperVariants = {
   hidden: { opacity: 0 },

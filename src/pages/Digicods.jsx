@@ -1,11 +1,11 @@
-import React from 'react';
+import React from 'react'
 
 const Digicods = () => {
   return (
     <div>
       digicode
     </div>
-  );
-};
+  )
+}
 
-export default Digicods;
+export default Digicods

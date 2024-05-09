@@ -1,39 +1,39 @@
-import React, { useRef, useState } from "react";
-import { motion } from "framer-motion";
-import contacts from "../constants/contacts";
+import React, { useRef, useState } from "react"
+import { motion } from "framer-motion"
+import contacts from "../constants/contacts"
 
-const ROTATION_RANGE = 25;
-const HALF_ROTATION_RANGE = ROTATION_RANGE / 2;
+const ROTATION_RANGE = 25
+const HALF_ROTATION_RANGE = ROTATION_RANGE / 2
 
 const MovingCard = () => {
-  const ref = useRef(null);
+  const ref = useRef(null)
 
-  const [rotateX, setRotateX] = useState(0);
-  const [rotateY, setRotateY] = useState(0);
+  const [rotateX, setRotateX] = useState(0)
+  const [rotateY, setRotateY] = useState(0)
 
   const handleMouseMove = (e) => {
-    if (!ref.current) return;
+    if (!ref.current) return
 
-    const rect = ref.current.getBoundingClientRect();
+    const rect = ref.current.getBoundingClientRect()
 
-    const width = rect.width;
-    const height = rect.height;
+    const width = rect.width
+    const height = rect.height
 
-    const mouseX = (e.clientX - rect.left) * ROTATION_RANGE;
-    const mouseY = (e.clientY - rect.top) * ROTATION_RANGE;
+    const mouseX = (e.clientX - rect.left) * ROTATION_RANGE
+    const mouseY = (e.clientY - rect.top) * ROTATION_RANGE
 
-    const rY = (mouseX / width - HALF_ROTATION_RANGE);
-    const rX = (mouseY / height - HALF_ROTATION_RANGE) * -1;
+    const rY = (mouseX / width - HALF_ROTATION_RANGE)
+    const rX = (mouseY / height - HALF_ROTATION_RANGE) * -1
 
-    setRotateX(rX);
-    setRotateY(rY);
-  };
+    setRotateX(rX)
+    setRotateY(rY)
+  }
 
   const handleMouseLeave = () => {
-    if (!ref.current) return;
-    setRotateX(0);
-    setRotateY(0);
-  };
+    if (!ref.current) return
+    setRotateX(0)
+    setRotateY(0)
+  }
 
   return (
     <motion.a
@@ -105,7 +105,7 @@ const MovingCard = () => {
         </span>
       </div>
     </motion.a>
-  );
-};
+  )
+}
 
-export default MovingCard;
+export default MovingCard

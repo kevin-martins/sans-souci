@@ -12,7 +12,7 @@ const Router = () => {
       <Route path="/" element={<Home />} />
       <Route path="realisations" element={<PictureGallery />} />
       {secondaryPageData.map((route) => (
-        <Route key={route.name} path={`/${route.name}`} element={<SecondaryPage {...route.data} />} />
+        <Route key={route.link} path={route.link} element={<SecondaryPage {...route.data} />} />
       ))}
       <Route path="*" element={<Error404 />} />
     </Routes>

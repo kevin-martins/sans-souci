@@ -3,6 +3,7 @@ import { imagePath } from '../helpers/helpers'
 import { Link } from 'react-router-dom'
 import TextSection from './TextSection'
 import { FaUser } from 'react-icons/fa'
+import { reviews } from '../constants/reviews'
 
 const Star = ({ fill }) => {
   return (
@@ -73,51 +74,6 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
   )
 }
 
-const reviews = [
-  {
-    rating: 5,
-    username: "Tom",
-    userProfile: "",
-    publishedTime: "2024-02-01T08:00:00Z",
-    feedback: "Produit de qualité, tarif raisonnable,pose rapide et efficace, Mr Martins est très professionnel."
-  },
-  {
-    rating: 5,
-    username: "Lorraine Theodore",
-    userProfile: "",
-    publishedTime: "2021-02-01T08:00:00Z",
-    feedback: "Mr Martins a effectué du très bon travail en changeant toutes les fenêtres de notre appartement. Je recommande."
-  },
-  {
-    rating: 5,
-    username: "S. Martins",
-    userProfile: "",
-    publishedTime: "2020-02-01T08:00:00Z",
-    feedback: "Entreprise sérieuse et pose de matériel de qualité par une bonne équipe professionnelle. Excellent rapport qualité prix."
-  },
-  {
-    rating: 5,
-    username: "Bertrand Marin",
-    userProfile: "",
-    publishedTime: "2021-02-01T08:00:00Z",
-    feedback: "Super professionnel ! Rapide, réactif, à l'écoute et super sympa."
-  },
-  {
-    rating: 5,
-    username: "Baptiste Cheio",
-    userProfile: "",
-    publishedTime: "2020-02-01T08:00:00Z",
-    feedback: "Merci Mr. Martins de vôtre intervention. Je vous recommande sans hésitation 😊 …"
-  },
-  {
-    rating: 5,
-    username: "michele hermet",
-    userProfile: "",
-    publishedTime: "2024-02-01T08:00:00Z",
-    feedback: "Travail soigné."
-  },
-]
-
 const Reviews = () => {
   return (
     <div className='w-full'>
@@ -132,7 +88,7 @@ const Reviews = () => {
           .splice(0, 3)
           .map((review, i) => (
             <CustomerReview
-              key={i}
+              key={review.id}
               rating={review.rating}
               username={review.username}
               userProfile={imagePath('veranda_1')}

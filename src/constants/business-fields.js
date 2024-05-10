@@ -1,5 +1,6 @@
 const businessFields = [
   {
+    id: 1,
     title: 'Une Véranda pour',
     highlight: "un Espace Convivial",// un Espace Lumineux et Convivial
     name: 'véranda',
@@ -10,6 +11,7 @@ const businessFields = [
     contact: '/contact#verandas',
   },
   {
+    id: 2,
     title: 'Des Fenêtre pour',
     highlight: 'Illuminer votre Intérieur',
     name: "fenêtre",
@@ -20,6 +22,7 @@ const businessFields = [
     contact: '/contact#fenetre',
   },
   {
+    id: 3,
     title: 'La Domotique pour',
     highlight: "Sécuriser votre Habitat",
     name: 'alarme et domotique',
@@ -30,6 +33,7 @@ const businessFields = [
     contact: '/contact#alarmes-et-domotique',
   },
   {
+    id: 4,
     title: 'Un Store pour',
     highlight: 'Sublimer vos Espaces',
     name: "store",
@@ -40,6 +44,7 @@ const businessFields = [
     contact: '/contact#stores',
   },
   {
+    id: 5,
     title: 'Des Portes pour',
     highlight: 'un Accueil Chaleureux',// une Entrée Accueillante
     name: 'porte et portail',
@@ -50,6 +55,7 @@ const businessFields = [
     contact: '/contact#portes-et-portails',
   },
   {
+    id: 6,
     title: 'Des Volets pour',
     highlight: 'Assurer votre Confort',// la Sécurité et le Confort, un Confort Assuré
     name: 'volet roulant',

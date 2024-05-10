@@ -23,8 +23,7 @@ const ContentElement = ({ field, i }) => {
   const wrapperRef = useRef(null)
   const { scrollYProgress } = useScroll({
     target: wrapperRef,
-    offset: ['start end', 'center center'],
-    once: true
+    offset: ['start end', 'center center']
   })
   const fromRight = useTransform(scrollYProgress, [0, .8], ['-50%', '0%'])
   const fromLeft = useTransform(scrollYProgress, [0, .8], ['50%', '0%'])
@@ -98,10 +97,10 @@ const ContentElement = ({ field, i }) => {
 const ScrollContent = () => {
   return (
     <motion.section
-      className='flex flex-col gap-12 my-20'
+      className='container mx-auto overflow-hidden flex flex-col gap-12 my-20'
     >
-      {businessFields.map((field, i) => (
-        <ContentElement key={i} field={field} i={i} />
+      {businessFields.map(field => (
+        <ContentElement key={field.id} field={field} i={field.id - 1} />
       ))}
     </motion.section>
   )

@@ -60,8 +60,8 @@ const FAQs = () => {
           <h3 className="mb-4 text-center text-3xl font-semibold">
             Questions fréquentes
           </h3>
-          {faqQuestions.map((question, i) => (
-            <QuestionAnswer key={i} {...question} />
+          {faqQuestions.map(question => (
+            <QuestionAnswer key={question.id} {...question} />
           ))}
         </div>
       </div>

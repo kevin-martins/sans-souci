@@ -2,7 +2,8 @@ import galeryImages, { ImageType } from "./galery-pictures";
 
 const secondaryPageData = [
   {
-    name: 'domotiques',
+    id: 1,
+    link: 'domotiques',
     data: {
       helmet: {
         title: "Domotique",
@@ -16,7 +17,8 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'telecommandes',// to complete
+    id: 2,
+    link: 'telecommandes',// to complete
     data: {
       helmet: {
         title: "Telecommandes",
@@ -30,7 +32,8 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'digicodes',
+    id: 3,
+    link: 'digicodes',
     data: {
       helmet: {
         title: "Nos digicodes",
@@ -43,7 +46,8 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'alarmes',
+    id: 4,
+    link: 'alarmes',
     data: {
       helmet: {
         title: "Systèmes d'Alarme",
@@ -56,7 +60,8 @@ const secondaryPageData = [
     }
   }, // Motorisation
   {
-    name: 'portes-garage',
+    id: 5,
+    link: 'portes-garage',
     data: {
       helmet: {
         title: "Nos portes de garage",
@@ -69,7 +74,8 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'volets-roulants',
+    id: 6,
+    link: 'volets-roulants',
     data: {
       helmet: {
         title: "Nos volets roulants sur mesure",
@@ -82,7 +88,8 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'stores',
+    id: 7,
+    link: 'stores',
     data: {
       helmet: {
         title: "Nos stores extérieurs et intérieurs",
@@ -95,7 +102,8 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'portes-entrees',
+    id: 8,
+    link: 'portes-entrees',
     data: {
       helmet: {
         title: "Nos portes d'entrée",
@@ -108,7 +116,8 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'verandas', // to complete
+    id: 9,
+    link: 'verandas', // to complete
     data: {
       helmet: {
         title: "Nos portes d'entrée",
@@ -121,20 +130,22 @@ const secondaryPageData = [
     }
   },
   {
-    name: 'fenetres',
+    id: 10,
+    link: 'fenetres',
     data: {
       helmet: {
         title: "Fenêtres",
         description: "Découvrez nos réalisations de fenêtres pour améliorer l'esthétique, l'isolation et la sécurité de votre maison. Choisissez parmi une variété de matériaux et de styles pour répondre à vos besoins spécifiques en matière de design et de performance.",
         keywords: "fenetre, fenetre pvc, fenetre de toit, velux, fenetre double vitrage, devis fenetre, changer fenetre, fenetre sur mesure, pose fenetre"
       },
-      title: "Fenêtres",
+      title: "Fenêtres et Velux",
       description: "Explorez notre gamme de fenêtres pour votre maison. Des fenêtres en PVC aux fenêtres en aluminium, nous offrons une variété de styles et de matériaux pour répondre à vos besoins en matière d'esthétique, d'isolation et de sécurité. Profitez d'une luminosité naturelle et d'une isolation thermique optimale avec nos solutions de fenêtres.",
       images: galeryImages.find(element => element.type === ImageType.FENETRE).images
     }
   },
   {
-    name: 'pergolas',
+    id: 11,
+    link: 'pergolas',
     data: {
       helmet: {
         title: "Nos pergolas",

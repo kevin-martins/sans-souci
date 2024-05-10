@@ -18,12 +18,10 @@ export const App = () => {
       <BrowserRouter>
         <NavBar />
         <main className='text-slate-100 bg-slate-800'>
-          <div className='min-h-screen'>
-            <div className='container overflow-x-hidden mx-auto'>
-              <div className="fixed z-50 right-0 top-px w-1 h-screen bg-slate-600 origin-top" />
-              <motion.div className="fixed z-50 right-0 top-px w-1 h-screen bg-slate-200 origin-top" style={{ scaleY }} />
-              <Router />
-            </div>
+          <div className='mx-auto'>
+            <div className="fixed z-50 right-0 top-px w-1 h-screen bg-slate-600 origin-top" />
+            <motion.div className="fixed z-50 right-0 top-px w-1 h-screen bg-slate-200 origin-top" style={{ scaleY }} />
+            <Router />
           </div>
         </main>
       </BrowserRouter>

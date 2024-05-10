@@ -236,10 +236,10 @@ const NavBar = () => {
   return (
     <motion.nav
       className={`fixed top-0 z-40 w-full px-6 text-white transition-all duration-300 ease-out lg:px-12
-        ${scrollPosition > 100 ? 'bg-neutral-950 py-3 shadow-xl' : 'bg-neutral-950/0 py-6 shadow-non'}
+        ${scrollPosition > 100 ? 'bg-slate-950 py-3 shadow-xl' : 'py-6 shadow-non'}
       `}
     >
-      <div className="mx-auto flex max-w-5xl items-center justify-between">
+      <div className="mx-auto flex max-w-3xl xl:max-w-5xl items-center justify-between">
         <div className="flex items-center gap-2">
           <Link
             to='/'

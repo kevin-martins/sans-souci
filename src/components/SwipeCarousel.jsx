@@ -4,8 +4,7 @@ import { imagePath } from "../helpers/helpers"
 import { useLocation } from "react-router-dom"
 import { IoIosArrowBack, IoIosArrowForward } from "react-icons/io"
 
-const ONE_SECOND = 1000
-const AUTO_DELAY = ONE_SECOND * 10
+const SWIPE_DELAY = 10000
 const DRAG_BUFFER = 10
 
 const springTransition = {
@@ -46,9 +45,9 @@ const Dots = ({ images, imgIndex, setImgIndex }) => (
         >
           {i+1}
         </motion.span>
-        <div
-          className={`h-px w-8 rounded-full transition-colors
-            ${i === imgIndex ? "bg-neutral-50" : "bg-neutral-500"}
+        <hr
+          className={`h-px w-8 rounded-full transition-colors border-px
+            ${i === imgIndex ? "border-neutral-50" : "border-neutral-500"}
           `}
         />
       </button>
@@ -77,7 +76,7 @@ const SwipeCarousel = ({ images }) => {
           return pv + 1
         })
       }
-    }, AUTO_DELAY)
+    }, SWIPE_DELAY)
 
     return () => clearInterval(intervalRef)
   }, [pathname, images, dragX])

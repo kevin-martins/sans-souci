@@ -57,13 +57,13 @@ const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback
 
   return (
     <Link to='https://www.google.com/maps/place/Sans+Souci/@48.5968096,2.4723074,17z/data=!3m1!4b1!4m6!3m5!1s0x47e5e721459d8ff9:0x43a741105f3ef661!8m2!3d48.5968096!4d2.4748877!16s%2Fg%2F11hcdw44_2?entry=ttu'
-      className="relative mx-auto w-96 p-4 transform hover:translate-x-1 hover:-translate-y-1 transition duration-300 bg-slate-900 rounded-lg m-3 hover:shadow-[-6px_6px_2px_black]"
+      className="relative mx-auto w-full sm:w-96 p-4 transform hover:translate-x-1 hover:-translate-y-1 transition duration-300 bg-slate-900 rounded-lg m-3 hover:shadow-[-6px_6px_2px_black]"
     >
       <div className="flex items-center mb-2">
-        <FaUser className='mr-2 bg-slate-300 rounded-full h-16 w-16 text-black p-1 pt-4' />
+        <FaUser className='mr-2 bg-slate-300 rounded-full h-10 w-10 sm:h-16 sm:w-16 text-black p-1 pt-4' />
         <div className=''>
-          <span className="block font-semibold text-lg mb-1">{username}</span>
-          <span className="absolute top-4 right-4 text-sm text-slate-300">{formattedTime}</span>
+          <span className="block font-semibold sm:text-lg mb-1">{username}</span>
+          <span className="absolute top-1 sm:top-4 right-4 text-sm sm:text-base text-slate-300">{formattedTime}</span>
           <div className="flex items-center mb-2">
             {renderStars(rating)}
           </div>

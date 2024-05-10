@@ -24,14 +24,14 @@ const SkillSlider = ({ direction, duration, children }) => {
 
 const Partners = () => {
   return (
-    <div id='parteners' className='max-w-5xl mx-auto rounded overflow-hidden bg-slate-800/70 pb-10 space-y-3'>
+    <div id='parteners' className='max-w-7xl mx-auto rounded overflow-hidden bg-slate-800/70 pb-10 space-y-3'>
       <SkillSlider direction={['0%', '-100%']} duration={25}>
         {partners.map(partner => (
           <img
             key={partner.id}
             src={imagePath(partner.filename, 'logos', 'svg')}
             alt={partner.alt}
-            className='max-w-none w-[100px] md:w-[150px]'
+            className='max-w-none w-[80px] sm:w-[100px] lg:w-[150px]'
           />
         ))}
       </SkillSlider>
@@ -41,7 +41,7 @@ const Partners = () => {
             key={partner.id}
             src={imagePath(partner.filename, 'logos', 'svg')}
             alt={partner.alt}
-            className='max-w-none w-[100px] md:w-[150px]'
+            className='max-w-none w-[80px] md:w-[100px] lg:w-[150px]'
           />
         ))}
       </SkillSlider>

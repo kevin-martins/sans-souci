@@ -3,7 +3,6 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import businessFields from '../constants/business-fields'
 import { imagePath } from '../helpers/helpers'
 import { Link } from 'react-router-dom'
-import { FaArrowRight } from 'react-icons/fa'
 
 const ImageContent = ({ filename, imageAlt, i }) => (
   <div className='relative lg:w-1/2 px-2 lg:p-0'>
@@ -13,7 +12,7 @@ const ImageContent = ({ filename, imageAlt, i }) => (
           : 'picture-deformation-l lg:rounded-l-lg ml-auto'
         } object-cover rounded-lg sm:w-[500px] w-[400px] aspect-square	`
       }
-      src={imagePath(filename)}
+      src={imagePath(`images/${filename}`)}
       alt={imageAlt}
       loading='lazy'
     />

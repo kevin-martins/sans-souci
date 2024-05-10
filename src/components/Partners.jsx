@@ -29,7 +29,7 @@ const Partners = () => {
         {partners.map(partner => (
           <img
             key={partner.id}
-            src={imagePath(partner.filename, 'logos', 'svg')}
+            src={imagePath(`logos/${partner.filename}`, 'svg')}
             alt={partner.alt}
             className='max-w-none w-[80px] sm:w-[100px] lg:w-[150px]'
           />
@@ -39,7 +39,7 @@ const Partners = () => {
         {partners.map(partner => (
           <img
             key={partner.id}
-            src={imagePath(partner.filename, 'logos', 'svg')}
+            src={imagePath(`logos/${partner.filename}`, 'svg')}
             alt={partner.alt}
             className='max-w-none w-[80px] md:w-[100px] lg:w-[150px]'
           />

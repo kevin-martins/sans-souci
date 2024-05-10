@@ -20,7 +20,7 @@ const Images = ({ images, imgIndex }) => {
       {images.map((image, i) => (
         <motion.img
           key={i}
-          src={imagePath(image)}
+          src={imagePath(`images/${image}`)}
           draggable={true}
           animate={{
             translateX: `-${imgIndex * 100}%`,

@@ -18,7 +18,7 @@ const Star = ({ fill }) => {
   )
 }
 
-const CustomerReview = ({ rating, username, userProfile, publishedTime, feedback }) => {
+const CustomerReview = ({ rating, username, publishedTime, feedback }) => {
   const calculateTimeSincePublished = (publishedTime) => {
     const currentTime = new Date()
     const reviewTime = new Date(publishedTime)
@@ -91,7 +91,6 @@ const Reviews = () => {
               key={review.id}
               rating={review.rating}
               username={review.username}
-              userProfile={imagePath('veranda_1')}
               publishedTime={review.publishedTime}
               feedback={review.feedback}
             />

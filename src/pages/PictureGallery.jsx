@@ -42,7 +42,7 @@ const PictureGallery = () => {
                 >
                   <motion.img
                     variants={imageVariants}
-                    src={imagePath(img.filename)}
+                    src={imagePath(`images/${img.filename}`)}
                     alt={img.alt}
                     width={250}
                     height={250}

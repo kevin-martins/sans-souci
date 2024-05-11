@@ -52,7 +52,7 @@ const HeroImageScroll = () => {
           src={imagePath('logo')}
           alt=''
           style={{ scale, y }}
-          className="relative z-10 object-cover w-full h-full"
+          className="relative z-10 object-top object-cover w-full h-full"
         />
         <motion.img
           src={imagePath('images/veranda_2')}

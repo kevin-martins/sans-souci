@@ -94,7 +94,7 @@ const ContentElement = ({ field, i }) => {
 const ScrollContent = () => {
   return (
     <motion.div
-      className='container mx-auto overflow-hidden flex flex-col gap-12 my-20'
+      className='xl:max-w-7xl lg:max-w-5xl mx-auto overflow-hidden flex flex-col gap-12 my-20'
     >
       {businessFields.map(field => (
         <ContentElement key={field.id} field={field} i={field.id - 1} />

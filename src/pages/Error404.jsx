@@ -5,9 +5,9 @@ const Error404 = () => {
   return (
     <div className='grid place-content-center h-screen'>
       <div>
-        <h2 className='text-5xl text-white'>
+        <h1 className='text-5xl text-white'>
           Erreur 404
-        </h2>
+        </h1>
         <p className='text-slate-300 text-lg'>Fermetures Sans-souci n'exerce pas dans cette catégorie</p>
         <Link
           to='/'

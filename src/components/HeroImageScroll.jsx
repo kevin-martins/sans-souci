@@ -3,10 +3,6 @@ import { motion, useScroll, useTransform } from 'framer-motion'
 import { getDiffYear, imagePath } from '../helpers/helpers'
 import CheckedList from './CheckedList'
 
-const Images = () => {
-  
-}
-
 const HeroImageScroll = () => {
   const wrapperRef = useRef(null)
   const { scrollYProgress } = useScroll({

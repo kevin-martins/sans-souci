@@ -214,7 +214,6 @@ const NavBar = () => {
   const [scrollPosition, setScrollPosition] = useState(0)
   const [isOpen, setIsOpen] = useState(false)
   const { pathname } = useLocation()
-  console.log(pathname)
 
   const handleScroll = () => {
     const position = window.scrollY

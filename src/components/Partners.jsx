@@ -31,6 +31,7 @@ const Partners = () => {
             key={partner.id}
             src={imagePath(`logos/${partner.filename}`, 'svg')}
             alt={partner.alt}
+            loading='lazy'
             className='max-w-none w-[80px] sm:w-[100px] lg:w-[150px]'
           />
         ))}
@@ -41,6 +42,7 @@ const Partners = () => {
             key={partner.id}
             src={imagePath(`logos/${partner.filename}`, 'svg')}
             alt={partner.alt}
+            loading='lazy'
             className='max-w-none w-[80px] md:w-[100px] lg:w-[150px]'
           />
         ))}

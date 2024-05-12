@@ -46,6 +46,7 @@ const PictureGallery = () => {
                     alt={img.alt}
                     width={250}
                     height={250}
+                    loading='lazy'
                     className='hover:rounded-lg shadow rounded ease-in-out transition-all duration-500 scale-95 hover:scale-105 object-cover w-full h-full'
                   />
                 </li>

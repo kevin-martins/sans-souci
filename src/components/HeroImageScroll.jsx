@@ -30,36 +30,42 @@ const HeroImageScroll = () => {
           src={imagePath('images/velux_3')}
           alt=''
           style={{ scale }}
+          loading="lazy"
           className="col-span-2 relative z-10 object-cover origin-top-left w-full h-full"
         />
         <motion.img
           src={imagePath('images/volet_roulant_3')}
           alt=''
           style={{ scale }}
+          loading="lazy"
           className="row-span-2 relative z-10 object-cover origin-top-right w-full h-full"
         />
         <motion.img
           src={imagePath('images/velux_1')}
           alt=''
           style={{ scale }}
+          loading="lazy"
           className="row-span-2 relative z-10 object-cover origin-bottom-left w-full h-full"
         />
         <motion.img
           src={imagePath('logo')}
           alt=''
           style={{ scale, y }}
+          loading="lazy"
           className="relative z-10 object-top object-cover w-full h-full"
         />
         <motion.img
           src={imagePath('images/veranda_2')}
           alt=''
           style={{ scale }}
+          loading="lazy"
           className="relative z-10 object-cover origin-bottom-left w-full h-full"
         />
         <motion.img
           src={imagePath('images/store_3')}
           alt=''
           style={{ scale }}
+          loading="lazy"
           className="relative z-10 object-cover origin-bottom-right w-full h-full"
         />
       </div>

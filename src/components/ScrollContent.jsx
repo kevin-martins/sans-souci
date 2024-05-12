@@ -30,7 +30,7 @@ const ContentElement = ({ field, i }) => {
   const isOdd = i % 2 !== 0
 
   return (
-    <motion.div
+    <motion.section
       className='relative overflow-hidden max-w-6xl mx-auto lg:my-auto flex flex-col lg:flex-row'
       ref={wrapperRef}
       style={{ translateX: isOdd ? fromRight : fromLeft }}
@@ -38,7 +38,7 @@ const ContentElement = ({ field, i }) => {
       {isOdd && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
       <div className='absolute top-1/2 right-1/2 -translate-y-1/2 translate-x-1/2 z-10
         lg:relative lg:top-auto lg:right-auto lg:translate-y-0 lg:translate-x-0 lg:w-1/2'>
-        <section className='flex my-auto flex-col justify-center h-full rounded-lg px-2 sm:px-12 py-3 bg-slate-800/70 lg:bg-transparent'>
+        <div className='flex my-auto flex-col justify-center h-full rounded-lg px-2 sm:px-12 py-3 bg-slate-800/70 lg:bg-transparent'>
           <h2 className='text-2xl sm:text-4xl xl:text-6xl tracking-tight text-slate-100 lg:text-left'>
             {field.title}
           </h2>
@@ -84,10 +84,10 @@ const ContentElement = ({ field, i }) => {
               prendre contact
             </Link>
           </div>
-        </section>
+        </div>
       </div>
       {!isOdd && <ImageContent filename={field.filename} imageAlt={field.alt} i={i} />}
-    </motion.div >
+    </motion.section>
   )
 }
 

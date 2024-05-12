@@ -84,8 +84,9 @@ const Reviews = () => {
       />
       <section className="max-w-5xl mx-auto flex flex-wrap px-10 mt-14">
         {reviews
-          .toSorted(() => 0.5 - Math.random())
-          .splice(0, 3)
+          .slice()
+          .sort(() => 0.5 - Math.random())
+          .slice(0, 3)
           .map((review, i) => (
             <CustomerReview
               key={review.id}

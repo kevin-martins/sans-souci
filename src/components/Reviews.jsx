@@ -1,5 +1,4 @@
 import React from 'react'
-import { imagePath } from '../helpers/helpers'
 import { Link } from 'react-router-dom'
 import TextSection from './TextSection'
 import { FaUser } from 'react-icons/fa'

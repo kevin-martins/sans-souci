@@ -5,10 +5,12 @@ const Error404 = () => {
   return (
     <div className='grid place-content-center h-screen'>
       <div>
-        <h1 className='text-5xl text-white'>
-          Erreur 404
-        </h1>
-        <p className='text-slate-300 text-lg'>Fermetures Sans-souci n'exerce pas dans cette catégorie</p>
+        <header>
+          <h1 className='text-5xl text-white'>
+            Erreur 404
+          </h1>
+          <p className='text-slate-300 text-lg'>Fermetures Sans-souci n'exerce pas dans cette catégorie</p>
+        </header>
         <Link
           to='/'
           className="px-3 py-3 w-fit sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden whitespace-nowrap border-[1px] 

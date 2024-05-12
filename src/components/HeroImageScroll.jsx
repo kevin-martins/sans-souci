@@ -13,7 +13,7 @@ const HeroImageScroll = () => {
   const scaleTitle = useTransform(scrollYProgress, [.2, .4], ['1', '.4'])
   const opacityTitle = useTransform(scrollYProgress, [.2, .5], ['1', '0'])
   return (
-    <motion.section ref={wrapperRef} className="h-[200vh]">
+    <motion.header ref={wrapperRef} className="h-[200vh]">
       <div className="h-[calc(100vh_-_80px)] sticky top-20 z-0 grid grid-cols-3 grid-rows-3 gap-4 p-4 overflow-hidden">
         <motion.div
           style={{
@@ -69,7 +69,7 @@ const HeroImageScroll = () => {
           className="relative z-10 object-cover origin-bottom-right w-full h-full"
         />
       </div>
-    </motion.section>
+    </motion.header>
   )
 }
 

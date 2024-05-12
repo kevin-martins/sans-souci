@@ -18,17 +18,16 @@ const secondaryPageData = [
   },
   {
     id: 2,
-    link: 'telecommandes',// to complete
+    link: 'telecommandes',
     data: {
       helmet: {
         title: "Telecommandes",
-        description: "Découvrez nos solutions domotiques pour rendre votre maison plus intelligente et connectée. Contrôlez vos équipements électriques, de sécurité et de confort à distance, pour une vie quotidienne plus facile et plus sécurisée.",
-        keywords: "domotique, domotique maison, maison connectée, installation domotique"
-
+        description: "Découvrez notre gamme de télécommandes pour automatiser et contrôler facilement vos équipements. Des solutions pratiques et innovantes pour simplifier votre quotidien.",
+        keywords: "telecommandes, telecommande, telecommande sans fil, telecommande universelle, commande a distance"
       },
       title: "Telecommandes",
-      description: "Transformez votre maison en maison connectée avec notre gamme de solutions domotiques. Contrôlez l'éclairage, le chauffage, les volets et bien plus encore depuis votre smartphone ou votre tablette. Profitez d'une vie plus confortable, sécurisée et économe en énergie grâce à la domotique.",
-      images: galeryImages.find(element => element.type === ImageType.DOMOTIQUE).images
+      description: "Explorez notre sélection de télécommandes sans fil pour commander vos équipements à distance avec facilité. Que ce soit pour votre système d'éclairage, votre système audio ou vos appareils électroniques, nos télécommandes vous offrent un contrôle pratique et intuitif.",
+      images: galeryImages.find(element => element.type === ImageType.TELECOMMANDE).images
     }
   },
   {
@@ -94,7 +93,7 @@ const secondaryPageData = [
       helmet: {
         title: "Nos stores extérieurs et intérieurs",
         description: "Découvrez nos stores extérieurs et intérieurs pour contrôler la lumière, protéger votre intimité et ajouter du style à votre espace. Avec une variété de modèles et de fonctionnalités disponibles, nos stores offrent à la fois esthétique et fonctionnalité.",
-        keywords: ""
+        keywords: "store, store banne, store banne motorisé, store exterieur, store ban electrique, store electrique, store sur mesure, store terrasse, store banne solaire"
       },
       title: "Stores",
       description: "Trouvez le store parfait pour votre maison parmi notre sélection de modèles haut de gamme. Que vous recherchiez un store banne pour votre terrasse, un store vénitien pour votre salon ou un store enrouleur pour votre chambre, nous avons des solutions pour tous les besoins.",
@@ -108,25 +107,25 @@ const secondaryPageData = [
       helmet: {
         title: "Nos portes d'entrée",
         description: "Découvrez nos portes d'entrée haut de gamme pour ajouter du style et de la sécurité à votre maison. Avec une gamme de designs et de finitions disponibles, nos portes d'entrée sur mesure s'adaptent à tous les styles architecturaux.",
-        keywords: ""
+        keywords: "porte d entree, porte d entrée, porte d entrée blindée, "
       },
       title: "Portes d'entrée",
-      description: "Trouvez la porte d'entrée parfaite pour votre maison parmi notre sélection de modèles haut de gamme. Avec des matériaux durables et des options de sécurité avancées, nos portes d'entrée offrent à la fois style et tranquillité d'esprit.",
+      description: "Que vous cherchiez à agrandir votre espace de vie, à créer un coin détente lumineux ou à profiter d'une vue imprenable sur votre jardin, nos vérandas offrent une solution élégante et fonctionnelle. Contactez-nous dès aujourd'hui pour obtenir votre devis personnalisé.",
       images: galeryImages.find(element => element.type === ImageType.PORTEENTREE).images
     }
   },
   {
     id: 9,
-    link: 'verandas', // to complete
+    link: 'verandas',
     data: {
       helmet: {
         title: "Nos portes d'entrée",
-        description: "Découvrez nos portes d'entrée haut de gamme pour ajouter du style et de la sécurité à votre maison. Avec une gamme de designs et de finitions disponibles, nos portes d'entrée sur mesure s'adaptent à tous les styles architecturaux.",
-        keywords: ""
+        description: "Découvrez nos vérandas sur mesure, conçues pour ajouter du style et de l'espace à votre maison. Profitez de la lumière naturelle et de vues panoramiques tout en créant un espace confortable pour toute la famille. Demandez votre devis dès maintenant.",
+        keywords: "veranda, verandas, véranda, veranda sur mesure, devis veranda"
       },
       title: "Portes d'entrée",
       description: "Trouvez la porte d'entrée parfaite pour votre maison parmi notre sélection de modèles haut de gamme. Avec des matériaux durables et des options de sécurité avancées, nos portes d'entrée offrent à la fois style et tranquillité d'esprit.",
-      images: galeryImages.find(element => element.type === ImageType.PORTEENTREE).images
+      images: galeryImages.find(element => element.type === ImageType.VERANDA).images
     }
   },
   {

@@ -7,12 +7,10 @@ export const ImageType = {
   VOLETROULANT: "VOLETROULANT",
   PERGOLA: "PERGOLA",
   STORE: "STORE",
-
   TELECOMMANDE: "TELECOMMANDE",
-  // ALARME: "ALARME",
-  // DIGICODE: "DIGICODE",
-  // VITRINE: "VITRINE",
-  // VOLETSOLAIRE: "VOLETSOLAIRE",
+  ALARME: "ALARME",
+  DIGICODE: "DIGICODE",
+  DOMOTIQUE: 'DOMOTIQUE'
 };
 
 const galeryImages = [
@@ -196,7 +194,7 @@ const galeryImages = [
   },
   {
     type: ImageType.ALARME,
-    name: "pergolas",
+    name: "alarmes",
     images: [
       {
         filename: "pergola_1",
@@ -233,6 +231,42 @@ const galeryImages = [
   {
     type: ImageType.TELECOMMANDE,
     name: "telecommandes",
+    images: [
+      {
+        filename: "telecommande_1",
+        alt: "Image d'une telecommande"
+      },
+      {
+        filename: "telecommande_2",
+        alt: "Image d'une telecommande"
+      },
+      {
+        filename: "telecommande_3",
+        alt: "Image d'une telecommande"
+      }
+    ],
+  },
+  {
+    type: ImageType.DOMOTIQUE,
+    name: "domotique",
+    images: [
+      {
+        filename: "telecommande_1",
+        alt: "Image d'une telecommande"
+      },
+      {
+        filename: "telecommande_2",
+        alt: "Image d'une telecommande"
+      },
+      {
+        filename: "telecommande_3",
+        alt: "Image d'une telecommande"
+      }
+    ],
+  },
+  {
+    type: ImageType.DIGICODE,
+    name: "digicode",
     images: [
       {
         filename: "telecommande_1",

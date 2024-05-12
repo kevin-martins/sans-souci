@@ -7,8 +7,8 @@ const businessFields = [
     description: "Profitez d'un espace supplémentaire et polyvalent avec nos vérandas sur mesure. Créez un coin de détente lumineux ou une extension fonctionnelle de votre intérieur.",
     filename: 'veranda_1',
     alt: "Une véranda vitrée pour l'extention d'une maison.",
-    photos: '/realisations/verandas',
-    contact: '/contact#verandas',
+    photos: '/realisations#verandas',
+    businessPage: 'verandas',
   },
   {
     id: 2,
@@ -18,8 +18,8 @@ const businessFields = [
     description: "Surveillez et contrôlez tous les aspects de votre domicile où que vous soyez, avec nos solutions domotiques intuitives et faciles à utiliser. Simplifiez votre quotidien et profitez d'un confort optimal.",
     filename: 'domotique_1',
     alt: "Un volet roulant qui s'ouvre grâce à notre solution domotique.",
-    photos: '/realisations/alarmes-et-domotique',
-    contact: '/contact#alarmes-et-domotique',
+    photos: '/realisations#alarmes-et-domotique',
+    businessPage: 'domotique',
   },
   {
     id: 3,
@@ -29,8 +29,8 @@ const businessFields = [
     description: "Créez un espace extérieur ombragé et confortable avec notre gamme de stores bannes. Profitez de moments de détente à l'abri du soleil tout en ajoutant une touche d'élégance à votre terrasse ou jardin.",
     filename: 'store_1',
     alt: 'Un maison avec deux stores bannes jaunes et un store gris.',
-    photos: '/realisations/stores',
-    contact: '/contact#stores',
+    photos: '/realisations#stores',
+    businessPage: 'stores',
   },
   {
     id: 4,
@@ -40,8 +40,8 @@ const businessFields = [
     description: "Optez pour nos volets roulants pour préserver votre intimité tout en contrôlant la luminosité de votre intérieur. Une solution pratique et esthétique pour votre maison.",
     filename: 'volet_roulant_2',
     alt: 'Un volet roulant électrique noir pour une porte fenêtre.',
-    photos: '/realisations/volets-roulants',
-    contact: '/contact#volets-roulants',
+    photos: '/realisations#volets-roulants',
+    businessPage: 'volets-roulants',
   },
 ];
 

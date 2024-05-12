@@ -50,7 +50,7 @@ const ContentElement = ({ field, i }) => {
           </p>
           <div className='mt-5 sm:mt-8 flex justify-center lg:justify-start gap-3'>
             <Link
-              to={field.photo}
+              to={field.photos}
               className="px-3 py-3 sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap border-[1px] 
                 border-slate-300 font-medium
                 text-slate-100 transition-all duration-300
@@ -67,7 +67,7 @@ const ContentElement = ({ field, i }) => {
               voir les photos
             </Link>
             <Link
-              to={field.photo}
+              to={field.businessPage}
               className={`px-3 py-3 sm:px-7 sm:py-4 rounded-md sm:rounded-lg relative z-0 flex overflow-hidden items-center gap-2 whitespace-nowrap border-[1px] 
               border-slate-600 font-medium
               text-slate-100 transition-all duration-300
@@ -81,7 +81,7 @@ const ContentElement = ({ field, i }) => {
                 hover:before:translate-y-[-200%] hover:before:translate-x-[${isOdd ? '' : '-' }200%]
                 active:scale-100`}
             >
-              prendre contact
+              en savoir plus
             </Link>
           </div>
         </div>

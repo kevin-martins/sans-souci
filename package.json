@@ -1,7 +1,7 @@
 {
   "name": "sans-souci",
-  "version": "0.1.0",
-  "homepage": "https://kevin-martins.github.io/",
+  "version": "2.0.0",
+  "homepage": "https://fenetres-sans-souci.fr/",
   "private": true,
   "dependencies": {
     "@reduxjs/toolkit": "^1.8.1",

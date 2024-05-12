@@ -3,7 +3,7 @@ import galeryImages, { ImageType } from "./galery-pictures";
 const secondaryPageData = [
   {
     id: 1,
-    link: 'domotiques',
+    link: 'domotique',
     data: {
       helmet: {
         title: "Domotique",
@@ -81,7 +81,7 @@ const secondaryPageData = [
         description: "Découvrez nos volets roulants sur mesure pour plus de confort, de sécurité et d'efficacité énergétique. Fabriqués avec des matériaux de haute qualité et équipés de fonctionnalités avancées, nos volets roulants offrent une solution de qualité pour votre maison.",
         keywords: "volet roulant, volet roulant solaire, volet roulant electrique, pose volet roulant, volet velux, volet solaire velux, volet roulant manuel"
       },
-      title: "Nos volets roulants",
+      title: "Nos volets roulants sur mesure",
       description: "Explorez notre gamme de volets roulants sur mesure conçus pour répondre à vos besoins spécifiques. Que vous recherchiez une meilleure isolation thermique, une obscurité totale ou une protection contre les intrusions, nos volets roulants offrent polyvalence et performance.",
       images: galeryImages.find(element => element.type === ImageType.VOLETROULANT).images
     }
@@ -109,7 +109,7 @@ const secondaryPageData = [
         description: "Découvrez nos portes d'entrée haut de gamme pour ajouter du style et de la sécurité à votre maison. Avec une gamme de designs et de finitions disponibles, nos portes d'entrée sur mesure s'adaptent à tous les styles architecturaux.",
         keywords: "porte d entree, porte d entrée, porte d entrée blindée, "
       },
-      title: "Portes d'entrée",
+      title: "Nos portes d'entrée",
       description: "Que vous cherchiez à agrandir votre espace de vie, à créer un coin détente lumineux ou à profiter d'une vue imprenable sur votre jardin, nos vérandas offrent une solution élégante et fonctionnelle. Contactez-nous dès aujourd'hui pour obtenir votre devis personnalisé.",
       images: galeryImages.find(element => element.type === ImageType.PORTEENTREE).images
     }
@@ -119,12 +119,12 @@ const secondaryPageData = [
     link: 'verandas',
     data: {
       helmet: {
-        title: "Nos portes d'entrée",
+        title: "Nos vérandas sur mesure",
         description: "Découvrez nos vérandas sur mesure, conçues pour ajouter du style et de l'espace à votre maison. Profitez de la lumière naturelle et de vues panoramiques tout en créant un espace confortable pour toute la famille. Demandez votre devis dès maintenant.",
         keywords: "veranda, verandas, véranda, veranda sur mesure, devis veranda"
       },
-      title: "Portes d'entrée",
-      description: "Trouvez la porte d'entrée parfaite pour votre maison parmi notre sélection de modèles haut de gamme. Avec des matériaux durables et des options de sécurité avancées, nos portes d'entrée offrent à la fois style et tranquillité d'esprit.",
+      title: "Nos vérandas sur mesure",
+      description: "Transformez votre espace de vie avec nos vérandas sur mesure. Conçues pour fusionner harmonieusement avec votre maison, nos vérandas offrent une abondance de lumière naturelle et une vue imprenable sur votre jardin. Créez un espace polyvalent pour vous détendre, recevoir des invités ou simplement profiter de la nature, quelles que soient les conditions météorologiques. Découvrez nos designs élégants et fonctionnels, et laissez-nous vous aider à réaliser votre vision de l'espace de vie idéal.",
       images: galeryImages.find(element => element.type === ImageType.VERANDA).images
     }
   },
@@ -133,7 +133,7 @@ const secondaryPageData = [
     link: 'fenetres',
     data: {
       helmet: {
-        title: "Fenêtres",
+        title: "Fenêtres et Velux",
         description: "Découvrez nos réalisations de fenêtres pour améliorer l'esthétique, l'isolation et la sécurité de votre maison. Choisissez parmi une variété de matériaux et de styles pour répondre à vos besoins spécifiques en matière de design et de performance.",
         keywords: "fenetre, fenetre pvc, fenetre de toit, velux, fenetre double vitrage, devis fenetre, changer fenetre, fenetre sur mesure, pose fenetre"
       },

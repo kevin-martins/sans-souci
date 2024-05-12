@@ -5,7 +5,7 @@ export const realisationSection = {
     {
       title: "Maison connectée",
       links: [
-        { to: "/domotiques", text: "Solutions Domotique" },
+        { to: "/domotique", text: "Solutions Domotique" },
         { to: "/telecommandes", text: "Telecommandes" },
         { to: "/digicodes", text: "Digicodes" },
         { to: "/alarmes", text: "Alarmes" }

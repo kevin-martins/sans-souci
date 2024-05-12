@@ -32,7 +32,7 @@ const CheckedList = () => {
       variants={wrapperVariants}
       initial='hidden'
       animate='show'
-      className='flex flex-col z-10 text-white md:text-xl sm:text-base text-sm'
+      className='flex flex-col z-10 text-white md:text-lg sm:text-base text-sm'
     >
       {checkedList.map(element => (
         <Elements key={element.ielement} {...element} />

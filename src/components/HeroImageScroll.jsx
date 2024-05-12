@@ -23,7 +23,7 @@ const HeroImageScroll = () => {
           className="absolute px-8 w-full h-screen z-20 flex flex-col items-center justify-center"
         >
           <h1 className="text-white text-5xl md:text-9xl font-bold text-center max-w-3xl">Fermetures Sans-souci</h1>
-          <p className="text-white text-sm md:text-base text-center max-w-xl mb-2 mt-4">Votre professionnel de la fermeture en Essonnes. Expert depuis {getDiffYear(1998)} ans.</p>
+          <p className="text-white text-base md:text-xl text-center max-w-xl mb-2 mt-4">Votre professionnel de la fermeture en Essonnes. Expert depuis {getDiffYear(1998)} ans.</p>
           <CheckedList />
         </motion.div>
         <motion.img

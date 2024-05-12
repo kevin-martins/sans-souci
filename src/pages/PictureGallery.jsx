@@ -27,7 +27,7 @@ const PictureGallery = () => {
       </Helmet>
       <div className='pt-20 mx-auto max-w-fit'>
         {galeryImages.map(content => (
-          <div key={content.name} className='p-10'>
+          <section key={content.name} id={content.businessPage} className='p-10'>
             <h2>{content.name}</h2>
             <motion.ul
               variants={wrapperVariants}
@@ -52,7 +52,7 @@ const PictureGallery = () => {
                 </li>
               ))}
             </motion.ul>
-          </div>
+          </section>
         ))}
       </div>
     </>

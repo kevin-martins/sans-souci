@@ -35,7 +35,7 @@ const Images = ({ images, imgIndex }) => {
   )
 }
 
-const Dots = ({ images, imgIndex, setImgIndex }) => (
+const Line = ({ images, imgIndex, setImgIndex }) => (
   <div className="flex w-full justify-center gap-2 overflow-hidden">
     {images.map((_, i) => (
       <button key={i} onClick={() => setImgIndex(i)} className="flex flex-col">
@@ -93,7 +93,7 @@ const SwipeCarousel = ({ images }) => {
 
   const handleClick = (previous) => {
     setImgIndex((pv) => {
-      if (pv === images.length - 1) {
+      if (pv === images.length - 1 && !previous) {
         return 0
       } else if (previous && pv === 0) {
         return images.length - 1
@@ -119,7 +119,7 @@ const SwipeCarousel = ({ images }) => {
       >
         <Images images={images} imgIndex={imgIndex} />
       </motion.div>
-      <Dots images={images} imgIndex={imgIndex} setImgIndex={setImgIndex} />
+      <Line images={images} imgIndex={imgIndex} setImgIndex={setImgIndex} />
       <button
         onClick={() => handleClick(true)}
         className="absolute top-1/2 -translate-y-1/2 left-10 text-3xl text-black hover:bg-slate-200 rounded-full w-16 h-16 duration-500"

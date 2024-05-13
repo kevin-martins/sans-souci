@@ -26,7 +26,7 @@ const secondaryPageData = [
         keywords: "telecommandes, telecommande, telecommande sans fil, telecommande universelle, commande a distance"
       },
       title: "Telecommandes",
-      description: "Explorez notre sélection de télécommandes sans fil pour commander vos équipements à distance avec facilité. Que ce soit pour votre système d'éclairage, votre système audio ou vos appareils électroniques, nos télécommandes vous offrent un contrôle pratique et intuitif.",
+      description: "Explorez notre sélection de télécommandes sans fil pour commander vos équipements à distance avec facilité. Que ce soit pour vos volets roulants, vos stores bannes ou tout autre appareils électroniques, nos télécommandes vous offrent un contrôle pratique et intuitif.",
       images: galeryImages.find(element => element.type === ImageType.TELECOMMANDE).images
     }
   },
@@ -57,7 +57,7 @@ const secondaryPageData = [
       description: "Protégez votre maison avec nos systèmes d'alarme de pointe. Nos solutions de sécurité intelligentes vous avertissent en cas d'intrusion et vous permettent de réagir rapidement en cas d'urgence. Avec des fonctionnalités telles que la détection de mouvement, la surveillance vidéo et le contrôle à distance, vous pouvez dormir tranquille en sachant que votre maison est sécurisée.",
       images: galeryImages.find(element => element.type === ImageType.ALARME).images
     }
-  }, // Motorisation
+  },
   {
     id: 5,
     link: 'portes-garage',

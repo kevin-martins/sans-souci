@@ -17,7 +17,7 @@ const Home = () => {
       <Helmet>
         <title>Fermetures Sans-souci - Votre professionnel de la fermeture en Essonnes</title>
         <meta name="description" content="Devis gratuit 100% gratuit ! Installation et paramétrage d'alarmes et de systèmes domotiques. Remplacement de vitres et vitrines. Pose, réglage et réparation de store et volet roulant. Intervention en urgence 24/24." />
-        <meta name="keywords" content="fenetre corbeil essonnes, store corbeil essonnes, pergola corbeil essonnes, velux corbeil essonnes, alarme corbeil essonnes domotique corbeil essonnes, volet corbeil essonnes, volet roulant corbeil essonnes" />
+        <meta name="keywords" content="fenetre corbeil essonnes, store corbeil essonnes, pergola corbeil essonnes, velux corbeil essonnes, alarme corbeil essonnes, domotique corbeil essonnes, volet corbeil essonnes, volet roulant corbeil essonnes" />
       </Helmet>
       <HeroImageScroll />
       <TextSection

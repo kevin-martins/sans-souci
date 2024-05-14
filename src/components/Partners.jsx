@@ -12,7 +12,7 @@ const SkillSlider = ({ direction, duration, children }) => {
             key={x}
             animate={{ x: direction }}
             transition={{ ease: 'linear', repeat: Infinity, duration }}
-            className='flex lg:gap-10 gap-3 px-1'
+            className='flex lg:gap-10 gap-3 px-3'
           >
             {children}
           </motion.div>

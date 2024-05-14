@@ -1,11 +1,11 @@
 import React from 'react'
-import { createRoot } from 'react-dom/client'
+import { hydrate, render } from 'react-dom'
 import App from './App'
 import './styles/index.css'
 
-const container = document.getElementById('root')
-const root = createRoot(container)
-
-root.render(
-  <App />
-)
+const rootElement = document.getElementById("root");
+if (rootElement.hasChildNodes()) {
+  hydrate(<App />, rootElement);
+} else {
+  render(<App />, rootElement);
+}
